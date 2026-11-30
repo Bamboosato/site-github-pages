@@ -1553,13 +1553,13 @@
       "appId": "secure-sync-memo",
       "category": "utilities",
       "public": true,
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-11-30",
       "githubUrl": "https://github.com/Bamboosato/secure-sync-memo",
-      "appUrl": "https://sync-memo-366f4.web.app/",
+      "appUrl": "https://memo.bamboosato.com/",
       "createdAt": "2026-11-27",
-      "updatedAt": "2026-11-27",
-      "commit": "05f61a436b9efb8895c240d9547d82097fa82a0d",
-      "commitUrl": "https://github.com/Bamboosato/secure-sync-memo/commit/05f61a436b9efb8895c240d9547d82097fa82a0d",
+      "updatedAt": "2026-11-30",
+      "commit": "6681990c6318ce41762e6082ae37b4cd1430b0d5",
+      "commitUrl": "https://github.com/Bamboosato/secure-sync-memo/commit/6681990c6318ce41762e6082ae37b4cd1430b0d5",
       "readmeUrl": "https://github.com/Bamboosato/secure-sync-memo/blob/05f61a436b9efb8895c240d9547d82097fa82a0d/README.md",
       "proposalId": "secure-sync-memo-initial-05f61a436b9e-public-listing",
       "siteBaseCommit": "5e92d15ad2bea43f629c29d8236e19956cb56e83",
@@ -1587,7 +1587,103 @@
         "method": "Independently retrieved repository metadata on 2026-11-27 UTC."
       },
       "usageEvidencePath": "docs/app-usage-evidence.json#repositories[secure-sync-memo]",
-      "note": "Initial bilingual listing. Fixed source supports personal notes with Google sign-in and browser-side body encryption; metadata is not encrypted and notes cannot be shared. Public static delivery observations and all verification limits are recorded in the usage evidence. No exact Hosting commit match or successful authenticated operation is claimed."
+      "note": "Initial bilingual listing. Fixed source supports personal notes with Google sign-in and browser-side body encryption; metadata is not encrypted and notes cannot be shared. Public static delivery observations and all verification limits are recorded in the usage evidence. No exact Hosting commit match or successful authenticated operation is claimed.",
+      "editorTrashPwaEvidence": {
+        "proposalId": "secure-sync-memo-05f61a436b9e-6681990c6318-editor-trash-pwa",
+        "checkedAt": "2026-11-30",
+        "siteBaseCommit": "aeca208363512648f22dd25913d53b4055fe2e82",
+        "baseCommit": "05f61a436b9efb8895c240d9547d82097fa82a0d",
+        "commit": "6681990c6318ce41762e6082ae37b4cd1430b0d5",
+        "sourceReference": "https://github.com/Bamboosato/secure-sync-memo/compare/05f61a436b9efb8895c240d9547d82097fa82a0d...6681990c6318ce41762e6082ae37b4cd1430b0d5",
+        "sourceUrls": [
+          "https://github.com/Bamboosato/secure-sync-memo/blob/6681990c6318ce41762e6082ae37b4cd1430b0d5/README.md",
+          "https://github.com/Bamboosato/secure-sync-memo/blob/6681990c6318ce41762e6082ae37b4cd1430b0d5/src/App.tsx",
+          "https://github.com/Bamboosato/secure-sync-memo/blob/6681990c6318ce41762e6082ae37b4cd1430b0d5/src/components/NoteEditor.tsx",
+          "https://github.com/Bamboosato/secure-sync-memo/blob/6681990c6318ce41762e6082ae37b4cd1430b0d5/src/components/NoteList.tsx",
+          "https://github.com/Bamboosato/secure-sync-memo/blob/6681990c6318ce41762e6082ae37b4cd1430b0d5/src/lib/launchParams.ts",
+          "https://github.com/Bamboosato/secure-sync-memo/blob/6681990c6318ce41762e6082ae37b4cd1430b0d5/vite.config.ts"
+        ],
+        "applicationUpdateDate": "2026-11-30",
+        "dateEvidence": {
+          "applicationUpdateDate": "2026-11-30",
+          "reason": "User-facing changes from merged PRs #13 and #14 on November 30; dependency-only changes are not separately listed."
+        },
+        "productionDeliveryEvidence": {
+          "source": "Coordinating audit handoff, 2026-11-30. Supplied anonymous static bundle and manifest comparison; not independently remeasured by this Cloud task.",
+          "canonicalUrl": "https://memo.bamboosato.com/",
+          "alternateUrl": "https://sync-memo-366f4.web.app/",
+          "asset": "/assets/index-BBNq8Voc.js",
+          "sameBundleAndManifestObserved": true,
+          "markers": [
+            "trash",
+            "share_target"
+          ],
+          "exactShaVerified": false,
+          "authenticatedOperationTested": false,
+          "installedPwaShareTested": false,
+          "crossDeviceTested": false
+        },
+        "notVerified": [
+          "Public hosts serve matching anonymous static bundle and manifest with trash and share-target markers; exact Firebase deployment SHA and authenticated save/restore, installed PWA share, or cross-device operation not independently tested."
+        ],
+        "previousInventory": {
+          "verifiedAt": "2026-11-27",
+          "appUrl": "https://sync-memo-366f4.web.app/",
+          "updatedAt": "2026-11-27",
+          "commit": "05f61a436b9efb8895c240d9547d82097fa82a0d",
+          "commitUrl": "https://github.com/Bamboosato/secure-sync-memo/commit/05f61a436b9efb8895c240d9547d82097fa82a0d"
+        },
+        "usageEvidencePath": "docs/app-usage-evidence.json#repositories[secure-sync-memo].editorTrashPwaEvidence"
+      }
+    },
+    {
+      "name": "Docklet",
+      "appId": "docklet",
+      "category": "utilities",
+      "public": true,
+      "verifiedAt": "2026-11-30",
+      "githubUrl": "https://github.com/Bamboosato/Docklet",
+      "createdAt": "2026-11-30",
+      "updatedAt": "2026-11-30",
+      "commit": "831df6dde0e65cac50bcc44b3b8784d535a8e5d1",
+      "commitUrl": "https://github.com/Bamboosato/Docklet/commit/831df6dde0e65cac50bcc44b3b8784d535a8e5d1",
+      "readmeUrl": "https://github.com/Bamboosato/Docklet/blob/831df6dde0e65cac50bcc44b3b8784d535a8e5d1/README.md",
+      "proposalId": "docklet-initial-831df6dde0e6-public-listing",
+      "siteBaseCommit": "aeca208363512648f22dd25913d53b4055fe2e82",
+      "dateEvidence": {
+        "applicationCreatedDate": "2026-11-30",
+        "applicationUpdateDate": "2026-11-30",
+        "repositoryCreatedAt": "2026-11-30T01:49:11Z",
+        "releasePublishedAt": "2026-11-30T01:57:40Z",
+        "reason": "Initial app creation and public release on November 30, as authorized; independently checked public repository and release metadata."
+      },
+      "implementationSources": [
+        "https://github.com/Bamboosato/Docklet/blob/831df6dde0e65cac50bcc44b3b8784d535a8e5d1/README.md",
+        "https://github.com/Bamboosato/Docklet/blob/831df6dde0e65cac50bcc44b3b8784d535a8e5d1/src/App.tsx",
+        "https://github.com/Bamboosato/Docklet/blob/831df6dde0e65cac50bcc44b3b8784d535a8e5d1/src-tauri/src/pwa_scanner.rs",
+        "https://github.com/Bamboosato/Docklet/blob/831df6dde0e65cac50bcc44b3b8784d535a8e5d1/src-tauri/src/win_window.rs",
+        "https://github.com/Bamboosato/Docklet/blob/831df6dde0e65cac50bcc44b3b8784d535a8e5d1/src-tauri/src/jump_list.rs",
+        "https://github.com/Bamboosato/Docklet/blob/831df6dde0e65cac50bcc44b3b8784d535a8e5d1/src-tauri/tauri.conf.json"
+      ],
+      "publicVisibilityEvidence": {
+        "url": "https://api.github.com/repos/Bamboosato/Docklet",
+        "private": false,
+        "method": "Public repository metadata independently retrieved on 2026-11-30 UTC."
+      },
+      "releaseEvidence": {
+        "url": "https://github.com/Bamboosato/Docklet/releases/tag/v0.1.0",
+        "metadataUrl": "https://api.github.com/repos/Bamboosato/Docklet/releases/tags/v0.1.0",
+        "tag": "v0.1.0",
+        "publishedAt": "2026-11-30T01:57:40Z",
+        "asset": "Docklet_0.1.0_x64-setup.exe",
+        "assetState": "uploaded",
+        "assetBytes": 2181931,
+        "installerDownloaded": false,
+        "signatureVerified": false,
+        "installerExecuted": false
+      },
+      "usageEvidencePath": "docs/app-usage-evidence.json#repositories[docklet]",
+      "note": "Windows desktop listing with Windows x64 installer distribution. No browser appUrl. Pinned source and release metadata only; no installer download, signature verification or execution."
     }
   ]
 }
