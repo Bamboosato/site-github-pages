@@ -386,9 +386,9 @@
       "appUrl": "https://local-document-preprocessor.vercel.app/",
       "homepageHttpStatus": 200,
       "createdAt": "2026-08-06",
-      "updatedAt": "2026-11-26",
-      "commit": "077083ab5065f5b09c866aaa51ebf584e9e72a67",
-      "commitUrl": "https://github.com/Bamboosato/local-document-preprocessor/commit/077083ab5065f5b09c866aaa51ebf584e9e72a67",
+      "updatedAt": "2026-12-01",
+      "commit": "f01e11d23dd3eaf6882ea83f4f4e755bee42cf96",
+      "commitUrl": "https://github.com/Bamboosato/local-document-preprocessor/commit/f01e11d23dd3eaf6882ea83f4f4e755bee42cf96",
       "readmeUrl": "https://github.com/Bamboosato/local-document-preprocessor/blob/main/README.md",
       "jsonOfflineUpdate": {
         "proposalId": "local-document-preprocessor-4ad89476a4ad-a6642c3bcc0b-json-input-pwa-generation",
@@ -404,11 +404,11 @@
           "https://github.com/Bamboosato/local-document-preprocessor/blob/12cf9d4c440fbc070329cf2c147eb62475791b01/docs/distribution-closeout-register.md"
         ]
       },
-      "verifiedAt": "2026-11-26",
+      "verifiedAt": "2026-12-01",
       "dateEvidence": {
-        "applicationUpdateDate": "2026-11-26",
+        "applicationUpdateDate": "2026-12-01",
         "timezone": "Asia/Tokyo",
-        "source": "Approved monitoring handoff: user-facing feature date on November 26 JST, not the portfolio editing date."
+        "source": "Approved monitoring handoff identifies December 1 JST as the actual production change date; not the portfolio editing date."
       },
       "jsonArrayElementsMermaidDirectionEvidence": {
         "proposalId": "local-document-preprocessor-12cf9d4c440f-9386c99ea42c-json-array-elements-mermaid-direction",
@@ -485,6 +485,59 @@
             "source": "Approved monitoring handoff: user-facing features integrated and publicly delivered on November 24 JST; not the portfolio editing date."
           }
         }
+      },
+      "webMarkdownSourceMetadataEvidence": {
+        "proposalId": "local-document-preprocessor-077083ab5065-f01e11d23dd3-web-markdown-source-metadata",
+        "updateId": "local-document-preprocessor-web-markdown-source-metadata-2026-12-01",
+        "checkedAt": "2026-12-01",
+        "checkedAtTimezone": "Etc/UTC",
+        "siteBaseCommit": "aeca208363512648f22dd25913d53b4055fe2e82",
+        "baseCommit": "077083ab5065f5b09c866aaa51ebf584e9e72a67",
+        "commit": "f01e11d23dd3eaf6882ea83f4f4e755bee42cf96",
+        "compareUrl": "https://github.com/Bamboosato/local-document-preprocessor/compare/077083ab5065f5b09c866aaa51ebf584e9e72a67...f01e11d23dd3eaf6882ea83f4f4e755bee42cf96",
+        "applicationUpdateDate": "2026-12-01",
+        "dateEvidence": {
+          "applicationUpdateDate": "2026-12-01",
+          "timezone": "Asia/Tokyo",
+          "source": "Approved monitoring handoff identifies December 1 JST as the actual production change date; not the portfolio editing date."
+        },
+        "sourcePaths": [
+          "README.md",
+          "src/components/WebPageInput.tsx",
+          "src/components/ResultCard.tsx",
+          "server/web-source.mjs",
+          "tests/e2e/web-source.spec.ts"
+        ],
+        "sourceUrls": [
+          "https://github.com/Bamboosato/local-document-preprocessor/blob/f01e11d23dd3eaf6882ea83f4f4e755bee42cf96/README.md",
+          "https://github.com/Bamboosato/local-document-preprocessor/blob/f01e11d23dd3eaf6882ea83f4f4e755bee42cf96/src/components/WebPageInput.tsx",
+          "https://github.com/Bamboosato/local-document-preprocessor/blob/f01e11d23dd3eaf6882ea83f4f4e755bee42cf96/src/components/ResultCard.tsx",
+          "https://github.com/Bamboosato/local-document-preprocessor/blob/f01e11d23dd3eaf6882ea83f4f4e755bee42cf96/server/web-source.mjs",
+          "https://github.com/Bamboosato/local-document-preprocessor/blob/f01e11d23dd3eaf6882ea83f4f4e755bee42cf96/tests/e2e/web-source.spec.ts"
+        ],
+        "featurePullRequests": [
+          "https://github.com/Bamboosato/local-document-preprocessor/pull/66",
+          "https://github.com/Bamboosato/local-document-preprocessor/pull/67",
+          "https://github.com/Bamboosato/local-document-preprocessor/pull/68"
+        ],
+        "publicVisibilityEvidence": {
+          "url": "https://api.github.com/repos/Bamboosato/local-document-preprocessor",
+          "visibility": "public",
+          "method": "Repository metadata independently retrieved through GitHub connector in this Cloud task."
+        },
+        "usageEvidencePath": "docs/app-usage-evidence.json#repositories[local-document-preprocessor].webMarkdownSourceMetadataEvidence",
+        "previousInventory": {
+          "updatedAt": "2026-11-26",
+          "verifiedAt": "2026-11-26",
+          "commit": "077083ab5065f5b09c866aaa51ebf584e9e72a67",
+          "commitUrl": "https://github.com/Bamboosato/local-document-preprocessor/commit/077083ab5065f5b09c866aaa51ebf584e9e72a67",
+          "dateEvidence": {
+            "applicationUpdateDate": "2026-11-26",
+            "timezone": "Asia/Tokyo",
+            "source": "Approved monitoring handoff: user-facing feature date on November 26 JST, not the portfolio editing date."
+          }
+        },
+        "scope": "December 1 JST production feature update. Prior evidence is retained unchanged. Fixed-source checks and inherited production observations are distinguished in the usage evidence; App URL and usage flags are unchanged."
       }
     },
     {
@@ -535,9 +588,9 @@
       "appUrl": "https://markdown-knowledge-board.vercel.app/",
       "homepageHttpStatus": 200,
       "createdAt": "2026-07-09",
-      "updatedAt": "2026-11-27",
-      "commit": "fc25829a4cf3e575309ec4f19fb5f9cd3850840d",
-      "commitUrl": "https://github.com/Bamboosato/markdown-knowledge-board/commit/fc25829a4cf3e575309ec4f19fb5f9cd3850840d",
+      "updatedAt": "2026-12-01",
+      "commit": "10cdd475efbfdef6c6aed596278dff946bcff06a",
+      "commitUrl": "https://github.com/Bamboosato/markdown-knowledge-board/commit/10cdd475efbfdef6c6aed596278dff946bcff06a",
       "readmeUrl": "https://github.com/Bamboosato/markdown-knowledge-board/blob/main/README.md",
       "implementationSources": [
         "https://github.com/Bamboosato/markdown-knowledge-board/blob/c10cf11b2c1cf6f8ba77f85740241124e727a8a5/src/App.tsx#L1830-L1975",
@@ -679,13 +732,11 @@
           "reason": "Feature commits, not the monitoring date; compared seven commits across 42 files."
         }
       },
-      "verifiedAt": "2026-11-27",
+      "verifiedAt": "2026-12-01",
       "dateEvidence": {
-        "applicationUpdateDate": "2026-11-27",
+        "applicationUpdateDate": "2026-12-01",
         "timezone": "Asia/Tokyo",
-        "committedAt": "2026-11-27T07:56:14Z",
-        "source": "https://github.com/Bamboosato/markdown-knowledge-board/commit/fc25829a4cf3e575309ec4f19fb5f9cd3850840d",
-        "reason": "Implementation date of note reordering, not the portfolio editing or monitoring date."
+        "source": "Approved monitoring handoff identifies December 1 JST as the actual production change date; not the portfolio editing date."
       },
       "windowsMcpSaveDestinationEvidence": {
         "proposalId": "markdown-knowledge-board-61b97b8482ae-6b8f4f25f1b3-windows-mcp-save-destination",
@@ -782,6 +833,55 @@
             "source": "Approved monitoring handoff: user-facing feature date on November 26 JST, not the portfolio editing date."
           }
         }
+      },
+      "previewExternalLinksEvidence": {
+        "proposalId": "markdown-knowledge-board-fc25829a4cf3-10cdd475efbf-preview-external-links",
+        "updateId": "markdown-knowledge-board-preview-external-links-2026-12-01",
+        "checkedAt": "2026-12-01",
+        "checkedAtTimezone": "Etc/UTC",
+        "siteBaseCommit": "aeca208363512648f22dd25913d53b4055fe2e82",
+        "baseCommit": "fc25829a4cf3e575309ec4f19fb5f9cd3850840d",
+        "commit": "10cdd475efbfdef6c6aed596278dff946bcff06a",
+        "compareUrl": "https://github.com/Bamboosato/markdown-knowledge-board/compare/fc25829a4cf3e575309ec4f19fb5f9cd3850840d...10cdd475efbfdef6c6aed596278dff946bcff06a",
+        "applicationUpdateDate": "2026-12-01",
+        "dateEvidence": {
+          "applicationUpdateDate": "2026-12-01",
+          "timezone": "Asia/Tokyo",
+          "source": "Approved monitoring handoff identifies December 1 JST as the actual production change date; not the portfolio editing date."
+        },
+        "sourcePaths": [
+          "src/components/MarkdownPreview.tsx",
+          "src/App.css",
+          "tests/e2e/phase2-ui-ux.spec.ts"
+        ],
+        "sourceUrls": [
+          "https://github.com/Bamboosato/markdown-knowledge-board/blob/10cdd475efbfdef6c6aed596278dff946bcff06a/src/components/MarkdownPreview.tsx",
+          "https://github.com/Bamboosato/markdown-knowledge-board/blob/10cdd475efbfdef6c6aed596278dff946bcff06a/src/App.css",
+          "https://github.com/Bamboosato/markdown-knowledge-board/blob/10cdd475efbfdef6c6aed596278dff946bcff06a/tests/e2e/phase2-ui-ux.spec.ts"
+        ],
+        "featurePullRequests": [
+          "https://github.com/Bamboosato/markdown-knowledge-board/pull/87"
+        ],
+        "publicVisibilityEvidence": {
+          "url": "https://api.github.com/repos/Bamboosato/markdown-knowledge-board",
+          "visibility": "public",
+          "method": "Repository metadata independently retrieved through GitHub connector in this Cloud task."
+        },
+        "usageEvidencePath": "docs/app-usage-evidence.json#repositories[markdown-knowledge-board].previewExternalLinksEvidence",
+        "previousInventory": {
+          "updatedAt": "2026-11-27",
+          "verifiedAt": "2026-11-27",
+          "commit": "fc25829a4cf3e575309ec4f19fb5f9cd3850840d",
+          "commitUrl": "https://github.com/Bamboosato/markdown-knowledge-board/commit/fc25829a4cf3e575309ec4f19fb5f9cd3850840d",
+          "dateEvidence": {
+            "applicationUpdateDate": "2026-11-27",
+            "timezone": "Asia/Tokyo",
+            "committedAt": "2026-11-27T07:56:14Z",
+            "source": "https://github.com/Bamboosato/markdown-knowledge-board/commit/fc25829a4cf3e575309ec4f19fb5f9cd3850840d",
+            "reason": "Implementation date of note reordering, not the portfolio editing or monitoring date."
+          }
+        },
+        "scope": "December 1 JST production feature update. Prior evidence is retained unchanged. Fixed-source checks and inherited production observations are distinguished in the usage evidence; App URL and usage flags are unchanged."
       }
     },
     {
