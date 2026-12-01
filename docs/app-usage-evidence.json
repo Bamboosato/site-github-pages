@@ -4457,6 +4457,189 @@
         "No real-device synchronization, key recovery, offline behavior or installed PWA test.",
         "No exact Firebase Hosting commit equivalence or fresh public HTTP 200 measurement in this Cloud task.",
         "No whole-note encryption, independent authentication/security audit, English application UI or unrestricted Google-account availability claim."
+      ],
+      "editorTrashPwaEvidence": {
+        "proposalId": "secure-sync-memo-05f61a436b9e-6681990c6318-editor-trash-pwa",
+        "checkedAt": "2026-11-30",
+        "checkedAtTimezone": "Etc/UTC",
+        "siteBaseCommit": "aeca208363512648f22dd25913d53b4055fe2e82",
+        "commit": "6681990c6318ce41762e6082ae37b4cd1430b0d5",
+        "sourceReference": "https://github.com/Bamboosato/secure-sync-memo/compare/05f61a436b9efb8895c240d9547d82097fa82a0d...6681990c6318ce41762e6082ae37b4cd1430b0d5",
+        "sourcePaths": [
+          "README.md",
+          "src/App.tsx",
+          "src/components/NoteEditor.tsx",
+          "src/components/NoteList.tsx",
+          "src/lib/launchParams.ts",
+          "vite.config.ts"
+        ],
+        "sourceUrls": [
+          "https://github.com/Bamboosato/secure-sync-memo/blob/6681990c6318ce41762e6082ae37b4cd1430b0d5/README.md",
+          "https://github.com/Bamboosato/secure-sync-memo/blob/6681990c6318ce41762e6082ae37b4cd1430b0d5/src/App.tsx",
+          "https://github.com/Bamboosato/secure-sync-memo/blob/6681990c6318ce41762e6082ae37b4cd1430b0d5/src/components/NoteEditor.tsx",
+          "https://github.com/Bamboosato/secure-sync-memo/blob/6681990c6318ce41762e6082ae37b4cd1430b0d5/src/components/NoteList.tsx",
+          "https://github.com/Bamboosato/secure-sync-memo/blob/6681990c6318ce41762e6082ae37b4cd1430b0d5/src/lib/launchParams.ts",
+          "https://github.com/Bamboosato/secure-sync-memo/blob/6681990c6318ce41762e6082ae37b4cd1430b0d5/vite.config.ts"
+        ],
+        "sourceBlobs": [
+          {
+            "path": "README.md",
+            "blobSha": "c31de9cad4456746f1d6488bee72cb6d35702132"
+          },
+          {
+            "path": "src/App.tsx",
+            "blobSha": "ba3daf9e02c4170f54e3af18a3049c1b30a24706"
+          },
+          {
+            "path": "src/components/NoteEditor.tsx",
+            "blobSha": "602ed820d570d7bfa0af5cfc1f2b1d25413e3dce"
+          },
+          {
+            "path": "src/components/NoteList.tsx",
+            "blobSha": "146f15d52dd054d85db7b7dffa0382458214638e"
+          },
+          {
+            "path": "src/lib/launchParams.ts",
+            "blobSha": "1d4b0a4b3efa7900102be85ae7ee8ba0a0e81e00"
+          },
+          {
+            "path": "vite.config.ts",
+            "blobSha": "22875faeee749cdf84355603e3e5562f66ee8e98"
+          }
+        ],
+        "applicationUpdateDate": "2026-11-30",
+        "notVerified": [
+          "Public hosts serve matching anonymous static bundle and manifest with trash and share-target markers; exact Firebase deployment SHA and authenticated save/restore, installed PWA share, or cross-device operation not independently tested."
+        ],
+        "baseCommit": "05f61a436b9efb8895c240d9547d82097fa82a0d",
+        "method": "All listed fixed public source files independently retrieved through GitHub in this Cloud task. Public-host static delivery comparison is inherited from the coordinating audit, not remeasured here.",
+        "confirmed": [
+          "NoteEditor.tsx and App.tsx connect interactive preview checklists and show trash notes read-only with restoration actions; NoteList.tsx provides the trash view.",
+          "vite.config.ts declares the PWA share_target; launchParams.ts parses shared text and App.tsx waits for sign-in/unlock before opening a new draft. Supported OS/browser and installation are prerequisites, not universal or iOS receiving support.",
+          "PR #14 removes the duplicate preview action-bar body-copy button; copying is available from the top button.",
+          "README recommends https://memo.bamboosato.com/. Existing Google sign-in/unlock, body-only encryption, unencrypted metadata, network requirements and no user-to-user sharing conditions remain unchanged."
+        ],
+        "pullRequests": [
+          {
+            "url": "https://github.com/Bamboosato/secure-sync-memo/pull/13",
+            "mergedAt": "2026-11-30T04:37:38Z",
+            "mergeCommit": "8aff929153a8e944e976e2ac7242d02e5973ed10"
+          },
+          {
+            "url": "https://github.com/Bamboosato/secure-sync-memo/pull/14",
+            "mergedAt": "2026-11-30T04:58:57Z",
+            "mergeCommit": "ceb48630c6e3ea28c72b11df4770bacfc40776b5"
+          }
+        ],
+        "dateEvidence": {
+          "applicationUpdateDate": "2026-11-30",
+          "reason": "User-facing changes from merged PRs #13 and #14 on November 30; dependency-only changes are not separately listed."
+        },
+        "productionDeliveryEvidence": {
+          "source": "Coordinating audit handoff, 2026-11-30. Supplied anonymous static bundle and manifest comparison; not independently remeasured by this Cloud task.",
+          "canonicalUrl": "https://memo.bamboosato.com/",
+          "alternateUrl": "https://sync-memo-366f4.web.app/",
+          "asset": "/assets/index-BBNq8Voc.js",
+          "sameBundleAndManifestObserved": true,
+          "markers": [
+            "trash",
+            "share_target"
+          ],
+          "exactShaVerified": false,
+          "authenticatedOperationTested": false,
+          "installedPwaShareTested": false,
+          "crossDeviceTested": false
+        },
+        "excludedClaims": [
+          "No user-to-user note sharing or LINE integration.",
+          "No verified iOS share receiving, exact Firebase deployment SHA, real-account save/restore/synchronization, or whole-note encryption."
+        ]
+      }
+    },
+    {
+      "proposalId": "docklet-initial-831df6dde0e6-public-listing",
+      "checkedAt": "2026-11-30",
+      "checkedAtTimezone": "Etc/UTC",
+      "siteBaseCommit": "aeca208363512648f22dd25913d53b4055fe2e82",
+      "commit": "831df6dde0e65cac50bcc44b3b8784d535a8e5d1",
+      "sourceReference": "https://github.com/Bamboosato/Docklet/tree/831df6dde0e65cac50bcc44b3b8784d535a8e5d1",
+      "sourcePaths": [
+        "README.md",
+        "src/App.tsx",
+        "src-tauri/src/pwa_scanner.rs",
+        "src-tauri/src/win_window.rs",
+        "src-tauri/src/jump_list.rs",
+        "src-tauri/tauri.conf.json"
+      ],
+      "sourceUrls": [
+        "https://github.com/Bamboosato/Docklet/blob/831df6dde0e65cac50bcc44b3b8784d535a8e5d1/README.md",
+        "https://github.com/Bamboosato/Docklet/blob/831df6dde0e65cac50bcc44b3b8784d535a8e5d1/src/App.tsx",
+        "https://github.com/Bamboosato/Docklet/blob/831df6dde0e65cac50bcc44b3b8784d535a8e5d1/src-tauri/src/pwa_scanner.rs",
+        "https://github.com/Bamboosato/Docklet/blob/831df6dde0e65cac50bcc44b3b8784d535a8e5d1/src-tauri/src/win_window.rs",
+        "https://github.com/Bamboosato/Docklet/blob/831df6dde0e65cac50bcc44b3b8784d535a8e5d1/src-tauri/src/jump_list.rs",
+        "https://github.com/Bamboosato/Docklet/blob/831df6dde0e65cac50bcc44b3b8784d535a8e5d1/src-tauri/tauri.conf.json"
+      ],
+      "sourceBlobs": [
+        {
+          "path": "README.md",
+          "blobSha": "f689dd9d784faeb0bfc9362027cdeca6029d87ea"
+        },
+        {
+          "path": "src/App.tsx",
+          "blobSha": "a0e3c1219f25712653777efe0e32a57619c32b33"
+        },
+        {
+          "path": "src-tauri/src/pwa_scanner.rs",
+          "blobSha": "35378008c2a44dbed93b4896fffb9faf86a27ee1"
+        },
+        {
+          "path": "src-tauri/src/win_window.rs",
+          "blobSha": "87621f6bc3ee2ff53ff83f8628295eb488f8d734"
+        },
+        {
+          "path": "src-tauri/src/jump_list.rs",
+          "blobSha": "d51406a08951a92fb06dfd2d48d4a7e7613409c7"
+        },
+        {
+          "path": "src-tauri/tauri.conf.json",
+          "blobSha": "c53d13412c16f54054129231b4ad9b2c92e6394f"
+        }
+      ],
+      "applicationUpdateDate": "2026-11-30",
+      "notVerified": [
+        "Pinned source and public tagged release asset metadata only. Installer was not downloaded, signature-verified, or run. No Windows or Chrome profile, Jump List or foreground switching smoke test."
+      ],
+      "name": "Docklet",
+      "appId": "docklet",
+      "access": "unknown",
+      "usageFeatures": [],
+      "method": "Fixed public source and public repository/release metadata independently retrieved through GitHub in this Cloud task; no installer download or execution.",
+      "confirmed": [
+        "pwa_scanner.rs identifies installed Chrome PWA shortcuts and distinguishes registrations by app ID and Chrome profile; App.tsx exposes import and launcher controls.",
+        "win_window.rs normally focuses an existing matching window unless always-new-window is enabled; jump_list.rs supports launch from the Windows taskbar right-click menu.",
+        "README and tauri.conf.json identify a Windows Tauri v2 / Rust / React / TypeScript desktop launcher. Public v0.1.0 release metadata lists an uploaded Windows x64 installer."
+      ],
+      "dateEvidence": {
+        "applicationCreatedDate": "2026-11-30",
+        "applicationUpdateDate": "2026-11-30",
+        "repositoryCreatedAt": "2026-11-30T01:49:11Z",
+        "releasePublishedAt": "2026-11-30T01:57:40Z",
+        "reason": "Initial app creation and public release on November 30, as authorized; independently checked public repository and release metadata."
+      },
+      "releaseEvidence": {
+        "url": "https://github.com/Bamboosato/Docklet/releases/tag/v0.1.0",
+        "metadataUrl": "https://api.github.com/repos/Bamboosato/Docklet/releases/tags/v0.1.0",
+        "tag": "v0.1.0",
+        "publishedAt": "2026-11-30T01:57:40Z",
+        "asset": "Docklet_0.1.0_x64-setup.exe",
+        "assetState": "uploaded",
+        "assetBytes": 2181931,
+        "installerDownloaded": false,
+        "signatureVerified": false,
+        "installerExecuted": false
+      },
+      "excludedClaims": [
+        "No browser appUrl, macOS/iOS support, offline guarantee, installer signature verification, or real Windows/Chrome operation claim."
       ]
     }
   ]

@@ -6,11 +6,11 @@ slug: secure-sync-memo
 category: utilities
 description: "Googleログインとパスフレーズで使う、本文をブラウザーで暗号化してFirebaseに保存する個人用Markdownメモ。"
 createdAt: "2026-11-27"
-updatedAt: "2026-11-27"
+updatedAt: "2026-11-30"
 status: active
 tags: ["React","TypeScript","Firebase","PWA"]
 featured: false
-appUrl: https://sync-memo-366f4.web.app/
+appUrl: https://memo.bamboosato.com/
 githubUrl: https://github.com/Bamboosato/secure-sync-memo
 access: login-required
 usageFeatures: []
@@ -26,12 +26,17 @@ usageNote: "Googleアカウントでログインし、パスフレーズで開�
 - Markdownの編集とプレビュー
 - タイトル・タグによる検索と絞り込み
 - ピン留めと、ピン留め済み・その他のメモそれぞれのグループ内での並べ替え
+- プレビューでのチェックリスト操作と、上部のコピーボタンからの本文コピー
+- 削除したメモをゴミ箱で確認・復元
+- 対応するOS・ブラウザーでインストールしたPWAへの、共有メニューからのテキスト取り込み
 
 ## 特徴
 
 メモ本文は端末のブラウザーで暗号化してからFirebaseに保存します。タイトル・タグ・日時などのメタデータは暗号化されません。本人の複数端末で使う設計で、メモを他の人と共有する機能はありません。
 
 初回利用と同期には通信が必要です。
+
+OSの共有メニューから受け取ったテキストは、ログインとロック解除後に新しい下書きとして開きます。通常は保存前の下書きになるため、内容を確認して保存してください。受け取りには対応環境とPWAのインストールが必要です。ほかの人へのメモ共有やLINE連携ではありません。
 
 ## 技術構成
 
