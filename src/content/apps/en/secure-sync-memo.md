@@ -6,11 +6,11 @@ slug: secure-sync-memo
 category: utilities
 description: "A personal Markdown notebook with Google sign-in and a passphrase, encrypting note bodies in the browser before saving them to Firebase."
 createdAt: "2026-11-27"
-updatedAt: "2026-11-27"
+updatedAt: "2026-11-30"
 status: active
 tags: ["React","TypeScript","Firebase","PWA"]
 featured: false
-appUrl: https://sync-memo-366f4.web.app/
+appUrl: https://memo.bamboosato.com/
 githubUrl: https://github.com/Bamboosato/secure-sync-memo
 access: login-required
 usageFeatures: []
@@ -26,12 +26,17 @@ Organize personal Markdown notes across your own devices. Sign in with a Google 
 - Markdown editing and preview
 - Search and filtering by title and tags
 - Pinning and reordering within each of the pinned and other notes groups
+- Toggle checklists in preview and copy the note body using the top copy button
+- Review and restore deleted notes from the trash
+- Receive text from the system share menu in the installed PWA on supported operating systems and browsers
 
 ## Design and usage
 
 Note bodies are encrypted in your device’s browser before they are saved to Firebase. Titles, tags, timestamps, and other metadata are not encrypted. The app is designed for use across your own devices and does not support sharing notes with other people.
 
 Initial use and synchronization require a network connection.
+
+Text received from the system share menu opens as a new draft after sign-in and unlocking. It normally remains an unsaved draft, so review the contents and save it. Receiving shared text requires a supported environment and PWA installation. This does not share notes with other users or add LINE integration.
 
 ## Technologies
 
