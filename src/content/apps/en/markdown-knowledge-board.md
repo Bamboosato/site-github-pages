@@ -6,7 +6,7 @@ slug: markdown-knowledge-board
 category: utilities
 description: "Organize Markdown notes with search, editing, previews, and export."
 createdAt: "2026-07-09"
-updatedAt: "2026-11-27"
+updatedAt: "2026-12-01"
 status: active
 tags: ["React","TypeScript","IndexedDB","Markdown"]
 featured: true
@@ -33,6 +33,10 @@ Import Markdown files and organize them with tags and search. Edit notes stored 
 - JSON backups and print/PDF output
 - Optional encrypted cloud backup and restore with GitHub or Google Drive
 - Markdown export of the current note to a selected Google Drive folder
+
+## Open external links without leaving the preview
+
+External links in Markdown previews open separately, leaving the current note view in place. Hover over or keyboard-focus a link to inspect its destination, and press Esc to dismiss it.
 
 ## Reorder notes with a long press
 

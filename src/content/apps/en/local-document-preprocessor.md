@@ -4,9 +4,9 @@ locale: en
 title: "Local Document Preprocessor"
 slug: local-document-preprocessor
 category: utilities
-description: "Convert documents and JSON into Markdown or text inside the browser."
+description: "Convert documents and JSON in the browser, or use a network connection to create Markdown from public web pages with source details."
 createdAt: "2026-08-06"
-updatedAt: "2026-11-26"
+updatedAt: "2026-12-01"
 status: active
 tags: ["React","TypeScript","WebAssembly","PDFium"]
 featured: true
@@ -14,7 +14,7 @@ appUrl: https://local-document-preprocessor.vercel.app/
 githubUrl: https://github.com/Bamboosato/local-document-preprocessor
 access: open
 usageFeatures: ["on-device-processing","no-registration"]
-usageNote: "In normal web use, selected documents, JSON, and conversion results are processed in your browser. The initial load requires a network connection. Offline use is available after the app has loaded and required static assets have finished caching. Inputs and results are not stored and are cleared when you reload or close the tab. Optional Windows Local MCP integration requires separate setup and supports explicit save requests to an already connected Markdown Knowledge Board."
+usageNote: "On-device processing and offline use apply only to File mode. Selected documents, JSON, and conversion results are processed in your browser. The initial load requires a network connection; File mode can be used offline after the app has loaded and required static assets have finished caching. Web page mode sends the entered URL to LDP’s fetch API and needs a network connection. Inputs and results are not stored in the app and are cleared when you reload or close the tab. Optional Windows Local MCP integration requires separate setup and supports explicit save requests to an already connected Markdown Knowledge Board."
 heroImage:
   src: /apps/local-document-preprocessor/hero.webp
   alt: "Concept illustration of converting headings, text, and a list from a fictional DOCX preparation note into Markdown and plain text."
@@ -28,10 +28,19 @@ Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and text-based PD
 
 ## Key features
 
+- Extract content from public HTTPS pages and preview, copy, or download Markdown with source details
 - Queued document processing with per-file settings
 - PDF page, slide, and sheet selection
 - Markdown/text downloads and document metadata
 - Convert an entire JSON document or one selected array or object into item tables, list tables, or Mermaid text
+
+## Create Markdown from web pages with source details
+
+In the Web page workspace, enter the URL of a public HTTPS page that does not require sign-in to extract its content, then preview, copy, or download the Markdown. Pages that require sign-in or JavaScript execution are unsupported. The entered URL is sent to LDP’s fetch API, so a network connection is required. Compare the extracted content with the original page before using it.
+
+Source details show the source URL, title, and retrieval time, plus available information such as authors, publication and modification dates, and site name. Markdown downloads include these details in YAML frontmatter. Markdown copying includes them by default; turn off the option to include source details to copy only the body.
+
+Query strings are omitted from saved source URLs by default. To include them, change the source URL saving setting before conversion. This setting applies to saved source details; it does not remove the query string from the URL used to fetch the page.
 
 ## Design and usage
 
@@ -39,7 +48,7 @@ Convert just the direct elements you select from a JSON array. Tables and Mermai
 
 JSON is parsed in the browser and exported as Markdown or plain text. The offline cache stores static app assets, not input documents or conversion results. Input size, depth, node count, and output-format limits apply.
 
-In normal web use, documents are processed in the browser without persistent document storage. PDF output is checked against an independent extraction path. OCR and PII masking are outside its scope, and image-only scanned PDFs are unsupported. Review converted output before use.
+In File mode, documents are processed in the browser without persistent document storage. PDF output is checked against an independent extraction path. OCR and PII masking are outside its scope, and image-only scanned PDFs are unsupported. Review converted output before use.
 
 ## Use a local Windows agent
 

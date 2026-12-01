@@ -1003,6 +1003,93 @@
           "Fixed Windows Local MCP guide, About page, save.mjs and SW. Author tested synthetic PDF and connected MKB. Combined cold start, alternate agents/devices and public offline generation not independently run.",
           "No application code, runtime, setup, live route provider, real device, or production website behavior was exercised by this content-edit task."
         ]
+      },
+      "webMarkdownSourceMetadataEvidence": {
+        "proposalId": "local-document-preprocessor-077083ab5065-f01e11d23dd3-web-markdown-source-metadata",
+        "updateId": "local-document-preprocessor-web-markdown-source-metadata-2026-12-01",
+        "checkedAt": "2026-12-01",
+        "checkedAtTimezone": "Etc/UTC",
+        "siteBaseCommit": "aeca208363512648f22dd25913d53b4055fe2e82",
+        "baseCommit": "077083ab5065f5b09c866aaa51ebf584e9e72a67",
+        "commit": "f01e11d23dd3eaf6882ea83f4f4e755bee42cf96",
+        "compareUrl": "https://github.com/Bamboosato/local-document-preprocessor/compare/077083ab5065f5b09c866aaa51ebf584e9e72a67...f01e11d23dd3eaf6882ea83f4f4e755bee42cf96",
+        "applicationUpdateDate": "2026-12-01",
+        "dateEvidence": {
+          "applicationUpdateDate": "2026-12-01",
+          "timezone": "Asia/Tokyo",
+          "source": "Approved monitoring handoff identifies December 1 JST as the actual production change date; not the portfolio editing date."
+        },
+        "sourcePaths": [
+          "README.md",
+          "src/components/WebPageInput.tsx",
+          "src/components/ResultCard.tsx",
+          "server/web-source.mjs",
+          "tests/e2e/web-source.spec.ts"
+        ],
+        "sourceUrls": [
+          "https://github.com/Bamboosato/local-document-preprocessor/blob/f01e11d23dd3eaf6882ea83f4f4e755bee42cf96/README.md",
+          "https://github.com/Bamboosato/local-document-preprocessor/blob/f01e11d23dd3eaf6882ea83f4f4e755bee42cf96/src/components/WebPageInput.tsx",
+          "https://github.com/Bamboosato/local-document-preprocessor/blob/f01e11d23dd3eaf6882ea83f4f4e755bee42cf96/src/components/ResultCard.tsx",
+          "https://github.com/Bamboosato/local-document-preprocessor/blob/f01e11d23dd3eaf6882ea83f4f4e755bee42cf96/server/web-source.mjs",
+          "https://github.com/Bamboosato/local-document-preprocessor/blob/f01e11d23dd3eaf6882ea83f4f4e755bee42cf96/tests/e2e/web-source.spec.ts"
+        ],
+        "featurePullRequests": [
+          "https://github.com/Bamboosato/local-document-preprocessor/pull/66",
+          "https://github.com/Bamboosato/local-document-preprocessor/pull/67",
+          "https://github.com/Bamboosato/local-document-preprocessor/pull/68"
+        ],
+        "pullRequestEvidence": [
+          {
+            "number": 66,
+            "merged": true,
+            "mergedAt": "2026-11-30T14:19:03Z",
+            "mergeCommit": "6fe2da7d7b3c7e30e5ed77f518c190baf7ebf896"
+          },
+          {
+            "number": 67,
+            "merged": true,
+            "mergedAt": "2026-11-30T23:33:20Z",
+            "mergeCommit": "c8b02a4def5c0f82eea3da983ad472dee263dea3"
+          },
+          {
+            "number": 68,
+            "merged": true,
+            "mergedAt": "2026-12-01T00:46:47Z",
+            "mergeCommit": "f01e11d23dd3eaf6882ea83f4f4e755bee42cf96"
+          }
+        ],
+        "publicVisibilityEvidence": {
+          "url": "https://api.github.com/repos/Bamboosato/local-document-preprocessor",
+          "visibility": "public",
+          "method": "Repository metadata independently retrieved through GitHub connector in this Cloud task."
+        },
+        "method": "The listed fixed source files and merged PR metadata/test reports were independently read through the GitHub connector in this Cloud content task. Production delivery observations and application desktop checks below are inherited from the approved parent monitoring handoff. No application feature test was rerun here.",
+        "confirmed": [
+          "Web page mode accepts public HTTPS pages that do not require sign-in. The entered URL is sent to /api/web-page; a network connection is required. Pages requiring sign-in or JavaScript execution are outside scope.",
+          "Web source details include source URL, title and retrieval time plus available author, publication/modification dates, site name and other metadata. ResultCard shows details, always includes them in Markdown downloads as YAML frontmatter, and includes them in Markdown copies by default with a body-only option.",
+          "WebPageInput sends the entered URL including its query to the fetch API. server/web-source.mjs removes query strings only from saved source URLs by default; the user can opt in before conversion. This is not removal of query parameters from the fetch request.",
+          "On-device processing and offline statements are explicitly scoped to File mode, including document/JSON conversion after initial online preparation and required static-asset caching. Existing access, usageFeatures and App URL are preserved. No claim is added for original-file metadata interoperability."
+        ],
+        "projectRecordedTests": {
+          "scope": "Pinned web-source.spec.ts uses an API fixture at 320px to assert source-inclusive default copying, body-only copying, always-source-inclusive Markdown download, and hidden source option for plain text. PR #66 reports unit/PWA/build/distribution and fixture extraction tests; #67 records the Vercel runtime fix; #68 reports source-copy/download and file-conversion regression checks. These project tests were read, not rerun here.",
+          "rerunInThisTask": false
+        },
+        "productionDeliveryEvidence": {
+          "method": "Approved parent monitoring handoff; not remeasured by this Cloud task.",
+          "observedDate": "2026-12-01",
+          "observedDateTimezone": "Asia/Tokyo",
+          "deploymentUrl": "https://vercel.com/bamboosato/local-document-preprocessor/ApPsA3pD5c8xaZP8wyG1no7H9wT5",
+          "exactSha": "f01e11d23dd3eaf6882ea83f4f4e755bee42cf96",
+          "state": "READY",
+          "target": "production",
+          "canonical": "https://ldp.bamboosato.com/",
+          "linkedAlias": "https://local-document-preprocessor.vercel.app/",
+          "note": "Monitoring matched the canonical and linked alias to this exact Ready production deployment. Existing App URL is the linked alias and is unchanged."
+        },
+        "notVerified": [
+          "No independent live Web extraction, network trace, private URL, authenticated page, offline or original-file metadata compatibility test was performed in this Cloud task. The existing originalUpdatedAt/export consumer-compatibility hold is retained separately.",
+          "Production Ready/source/alias matching is inherited from the approved monitoring handoff, not remeasured in this Cloud task. No newly deployed portfolio appearance, physical device or other-browser verification."
+        ]
       }
     },
     {
@@ -1779,6 +1866,75 @@
         "notVerified": [
           "No independent touch, production iPhone or real cloud backup/restore test.",
           "No fresh production HTTP 200 measurement in this Cloud task; source and inherited deployment evidence do not establish interactive success."
+        ]
+      },
+      "previewExternalLinksEvidence": {
+        "proposalId": "markdown-knowledge-board-fc25829a4cf3-10cdd475efbf-preview-external-links",
+        "updateId": "markdown-knowledge-board-preview-external-links-2026-12-01",
+        "checkedAt": "2026-12-01",
+        "checkedAtTimezone": "Etc/UTC",
+        "siteBaseCommit": "aeca208363512648f22dd25913d53b4055fe2e82",
+        "baseCommit": "fc25829a4cf3e575309ec4f19fb5f9cd3850840d",
+        "commit": "10cdd475efbfdef6c6aed596278dff946bcff06a",
+        "compareUrl": "https://github.com/Bamboosato/markdown-knowledge-board/compare/fc25829a4cf3e575309ec4f19fb5f9cd3850840d...10cdd475efbfdef6c6aed596278dff946bcff06a",
+        "applicationUpdateDate": "2026-12-01",
+        "dateEvidence": {
+          "applicationUpdateDate": "2026-12-01",
+          "timezone": "Asia/Tokyo",
+          "source": "Approved monitoring handoff identifies December 1 JST as the actual production change date; not the portfolio editing date."
+        },
+        "sourcePaths": [
+          "src/components/MarkdownPreview.tsx",
+          "src/App.css",
+          "tests/e2e/phase2-ui-ux.spec.ts"
+        ],
+        "sourceUrls": [
+          "https://github.com/Bamboosato/markdown-knowledge-board/blob/10cdd475efbfdef6c6aed596278dff946bcff06a/src/components/MarkdownPreview.tsx",
+          "https://github.com/Bamboosato/markdown-knowledge-board/blob/10cdd475efbfdef6c6aed596278dff946bcff06a/src/App.css",
+          "https://github.com/Bamboosato/markdown-knowledge-board/blob/10cdd475efbfdef6c6aed596278dff946bcff06a/tests/e2e/phase2-ui-ux.spec.ts"
+        ],
+        "featurePullRequests": [
+          "https://github.com/Bamboosato/markdown-knowledge-board/pull/87"
+        ],
+        "pullRequestEvidence": [
+          {
+            "number": 87,
+            "merged": true,
+            "mergedAt": "2026-12-01T02:09:19Z",
+            "mergeCommit": "10cdd475efbfdef6c6aed596278dff946bcff06a"
+          }
+        ],
+        "publicVisibilityEvidence": {
+          "url": "https://api.github.com/repos/Bamboosato/markdown-knowledge-board",
+          "visibility": "public",
+          "method": "Repository metadata independently retrieved through GitHub connector in this Cloud task."
+        },
+        "method": "The listed fixed source files and merged PR metadata/test reports were independently read through the GitHub connector in this Cloud content task. Production delivery observations and application desktop checks below are inherited from the approved parent monitoring handoff. No application feature test was rerun here.",
+        "confirmed": [
+          "Interactive Markdown preview Web links open separately using target=_blank with noopener noreferrer, leaving the current note view in place. Copy describes only external links in Markdown previews.",
+          "Mouse hover or keyboard focus shows a link destination tooltip; Escape dismisses it. CSS wraps long destinations within the viewport.",
+          "Existing access, usageFeatures, App URL, storage, cloud integration, Local MCP and other unrelated descriptions are retained. No installed mobile PWA return-control behavior is promised."
+        ],
+        "projectRecordedTests": {
+          "scope": "Pinned phase2-ui-ux.spec.ts contains a 390px tooltip/keyboard/Escape case and a 1280px mocked external-page case preserving preview state, scroll and unsaved text when the popup closes. PR #87 reports three targeted Windows Chromium E2Es, changed-file ESLint and build passing, with installed mobile PWA explicitly unverified. Tests were read, not rerun here; desktop application checks were supplied by the monitoring handoff.",
+          "rerunInThisTask": false
+        },
+        "productionDeliveryEvidence": {
+          "method": "Approved parent monitoring handoff; not remeasured by this Cloud task.",
+          "observedDate": "2026-12-01",
+          "observedDateTimezone": "Asia/Tokyo",
+          "deploymentUrl": "https://vercel.com/bamboosato/markdown-knowledge-board/BNZj2fyhWWaLoVd89uJaEp83wQLP",
+          "exactSha": "10cdd475efbfdef6c6aed596278dff946bcff06a",
+          "state": "READY",
+          "target": "production",
+          "canonical": "https://mkb.bamboosato.com/",
+          "linkedAlias": "https://markdown-knowledge-board.vercel.app/",
+          "note": "Monitoring matched the canonical and linked alias to this exact Ready production deployment. Existing App URL is the linked alias and is unchanged."
+        },
+        "notVerified": [
+          "Installed mobile PWA behavior, including a particular close/back control or return path, is not independently verified.",
+          "This Cloud task did not exercise the live app, real notes, authenticated integrations, offline mode, physical devices or other browsers. Inherited production and desktop-browser observations are distinct from local portfolio display verification.",
+          "New portfolio production appearance is unverified; this task only prepares a draft PR."
         ]
       }
     },
