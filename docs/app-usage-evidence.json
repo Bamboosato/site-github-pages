@@ -3896,6 +3896,63 @@
           "No public-app ellipse/Shift drag, edit/copy/save, OCR/barcode, retention/storage, native PWA, offline, cross-browser or physical-device test.",
           "Static delivery hashes are inherited measurements. This Cloud did not remeasure public bytes or prove whole-build equivalence. Historical initial-listing evidence remains at its original source."
         ]
+      },
+      "printPdfEvidence": {
+        "proposalId": "clip-tray-5c7f91c79afd-5a62f1485904-print-pdf",
+        "checkedAt": "2026-12-02",
+        "checkedAtTimezone": "Etc/UTC",
+        "siteBaseCommit": "e0eb8bc3215185878bef3b2147170a5fe1270847",
+        "baseCommit": "5c7f91c79afd290e9fe73fc5b1193d2dcb3c297a",
+        "commit": "5a62f148590400b6135a7ecb6a92b32a7f4ed8f7",
+        "commitUrl": "https://github.com/Bamboosato/clip-tray/commit/5a62f148590400b6135a7ecb6a92b32a7f4ed8f7",
+        "compareUrl": "https://github.com/Bamboosato/clip-tray/compare/5c7f91c79afd290e9fe73fc5b1193d2dcb3c297a...5a62f148590400b6135a7ecb6a92b32a7f4ed8f7",
+        "sourcePaths": [
+          "README.md",
+          "docs/SPEC.md",
+          "src/components/LightboxModal.tsx",
+          "src/utils/printClip.ts"
+        ],
+        "sourceUrls": [
+          "https://github.com/Bamboosato/clip-tray/blob/5a62f148590400b6135a7ecb6a92b32a7f4ed8f7/README.md",
+          "https://github.com/Bamboosato/clip-tray/blob/5a62f148590400b6135a7ecb6a92b32a7f4ed8f7/docs/SPEC.md",
+          "https://github.com/Bamboosato/clip-tray/blob/5a62f148590400b6135a7ecb6a92b32a7f4ed8f7/src/components/LightboxModal.tsx",
+          "https://github.com/Bamboosato/clip-tray/blob/5a62f148590400b6135a7ecb6a92b32a7f4ed8f7/src/utils/printClip.ts"
+        ],
+        "applicationUpdateDate": "2026-12-02",
+        "dateEvidence": {
+          "featureCommit": "6294595c35cf41c650f00c0bfcdd75455742b9f3",
+          "featureCommittedAt": "2026-12-02T02:28:20Z",
+          "timezone": "Asia/Tokyo",
+          "reason": "Single-image print/PDF feature commit date in JST, not the monitoring or site-edit date."
+        },
+        "method": "Fixed public README, specification and implementation independently reviewed in this task. Exact-SHA GitHub Vercel status independently rechecked; production READY and custom-domain correspondence inherited from the coordinating audit handoff.",
+        "confirmed": [
+          "The standard-preview toolbar and Ctrl/Meta+P invoke handlePrint. The shortcut requires focus outside text inputs; editing mode does not invoke this print handler.",
+          "handlePrint passes the current saved clip and trimmed memo draft to printClipImage. The helper loads clip.imageBlob into a separate iframe and calls its browser print dialog; PDF saving uses that dialog.",
+          "A nonempty memo is included. Its CSS limits height and hides overflow, so full-note output and single-page results across browsers are not claimed.",
+          "Existing registration, browser-local storage, retention, pinning, OCR/network, PWA and offline caveats remain unchanged."
+        ],
+        "productionEvidence": {
+          "source": "Coordinating audit handoff, 2026-12-02; not a fresh public-app measurement by this Cloud task.",
+          "commit": "5a62f148590400b6135a7ecb6a92b32a7f4ed8f7",
+          "target": "production",
+          "state": "READY",
+          "url": "https://clip-tray.bamboosato.com/",
+          "customDomainMatchesDeployment": true,
+          "deploymentUrl": "https://vercel.com/bamboosato/clip-tray/G5jLvXvLmfu6oSZTm1CYEBZ8BATP",
+          "interactionTested": false
+        },
+        "independentGithubStatus": {
+          "url": "https://api.github.com/repos/Bamboosato/clip-tray/commits/5a62f148590400b6135a7ecb6a92b32a7f4ed8f7/status",
+          "context": "Vercel",
+          "state": "success",
+          "targetUrl": "https://vercel.com/bamboosato/clip-tray/G5jLvXvLmfu6oSZTm1CYEBZ8BATP"
+        },
+        "notVerified": [
+          "Print dialog, physical printing and PDF saving were not exercised.",
+          "No unsaved image-edit output, full-note output, one-page guarantee or universal browser compatibility is claimed.",
+          "No new public-app HTTP/asset measurements, physical-device, PWA or offline tests were performed in this site-content task."
+        ]
       }
     },
     {
