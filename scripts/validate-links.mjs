@@ -3,6 +3,7 @@ import { join, relative } from 'node:path';
 import { load } from 'cheerio';
 import { filesUnder, readContent } from './content-files.mjs';
 import { normalizeBase, pagePath, withBase } from '../src/lib/paths.ts';
+import featuredAppIds from '../src/config/featured-apps.json' with { type: 'json' };
 import { siteConfig } from '../src/config/site.ts';
 import { accessLabels, usageFeatures, ui, categories, categoryDescriptions } from '../src/i18n/ui.ts';
 const base = normalizeBase(process.env.SITE_BASE || siteConfig.base);
@@ -34,6 +35,9 @@ for (const [url, { $ }] of pages) {
   const presentCategories = Object.keys(categories).filter((id) => localeApps.some((entry) => entry.data.category === id));
   const category = languagePath.match(/^\/apps\/category\/([^/]+)\/$/)?.[1];
   if (languagePath === '/') {
+    const cardIds = (list) => $(`[data-app-list="${list}"] .app-card`).map((_, el) => $(el).attr('data-app-id')).get();
+    if (JSON.stringify(cardIds('featured')) !== JSON.stringify(featuredAppIds)) errors.push(`${url}: featured app order differs`);
+    if (JSON.stringify(cardIds('recent')) !== JSON.stringify(localeApps.slice(0, 3).map((entry) => entry.data.appId))) errors.push(`${url}: recent app update order differs`);
     const tiles = $('.category-tile');
     const expectedLinks = presentCategories.map((id) => withBase(pagePath(locale, `apps/category/${id}/`), base));
     if (JSON.stringify(tiles.map((_, el) => $(el).attr('href')).get()) !== JSON.stringify(expectedLinks)) errors.push(`${url}: Home category order or links differ`);
