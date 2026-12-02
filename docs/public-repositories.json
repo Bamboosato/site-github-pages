@@ -1395,18 +1395,18 @@
       "appId": "clip-tray",
       "category": "utilities",
       "public": true,
-      "verifiedAt": "2026-11-20",
+      "verifiedAt": "2026-12-02",
       "githubUrl": "https://github.com/Bamboosato/clip-tray",
       "appUrl": "https://clip-tray.bamboosato.com/",
       "homepageHttpStatus": 200,
       "homepageHttpStatusSource": "Parent Dot independent HTTP observation; Cloud retrieval remained blocked by its tunnel.",
-      "updatedAt": "2026-11-20",
-      "commit": "5c7f91c79afd290e9fe73fc5b1193d2dcb3c297a",
-      "commitUrl": "https://github.com/Bamboosato/clip-tray/commit/5c7f91c79afd290e9fe73fc5b1193d2dcb3c297a",
+      "updatedAt": "2026-12-02",
+      "commit": "5a62f148590400b6135a7ecb6a92b32a7f4ed8f7",
+      "commitUrl": "https://github.com/Bamboosato/clip-tray/commit/5a62f148590400b6135a7ecb6a92b32a7f4ed8f7",
       "readmeUrl": "https://github.com/Bamboosato/clip-tray/blob/95dfc7229d2e3e9924ce304c5f17dfb336366943/README.md",
       "proposalId": "clip-tray-initial-95dfc7229d2e-public-listing",
       "repositoryId": 1463637760,
-      "sourceHead": "5c7f91c79afd290e9fe73fc5b1193d2dcb3c297a",
+      "sourceHead": "5a62f148590400b6135a7ecb6a92b32a7f4ed8f7",
       "dateEvidence": {
         "featureCommit": "08704195b122f5038b67c7c976a9f476ed7bc71b",
         "featureCommitDate": "2026-11-19T07:35:04Z",
@@ -1464,6 +1464,43 @@
           "featureCommit": "5c7f91c79afd290e9fe73fc5b1193d2dcb3c297a",
           "featureCommittedAt": "2026-11-20T08:16:03Z",
           "reason": "Ellipse/circle frame implementation commit date, not monitoring date."
+        }
+      },
+      "printPdfEvidence": {
+        "proposalId": "clip-tray-5c7f91c79afd-5a62f1485904-print-pdf",
+        "checkedAt": "2026-12-02",
+        "checkedAtTimezone": "Etc/UTC",
+        "siteBaseCommit": "e0eb8bc3215185878bef3b2147170a5fe1270847",
+        "baseCommit": "5c7f91c79afd290e9fe73fc5b1193d2dcb3c297a",
+        "commit": "5a62f148590400b6135a7ecb6a92b32a7f4ed8f7",
+        "commitUrl": "https://github.com/Bamboosato/clip-tray/commit/5a62f148590400b6135a7ecb6a92b32a7f4ed8f7",
+        "compareUrl": "https://github.com/Bamboosato/clip-tray/compare/5c7f91c79afd290e9fe73fc5b1193d2dcb3c297a...5a62f148590400b6135a7ecb6a92b32a7f4ed8f7",
+        "sourcePaths": [
+          "README.md",
+          "docs/SPEC.md",
+          "src/components/LightboxModal.tsx",
+          "src/utils/printClip.ts"
+        ],
+        "sourceUrls": [
+          "https://github.com/Bamboosato/clip-tray/blob/5a62f148590400b6135a7ecb6a92b32a7f4ed8f7/README.md",
+          "https://github.com/Bamboosato/clip-tray/blob/5a62f148590400b6135a7ecb6a92b32a7f4ed8f7/docs/SPEC.md",
+          "https://github.com/Bamboosato/clip-tray/blob/5a62f148590400b6135a7ecb6a92b32a7f4ed8f7/src/components/LightboxModal.tsx",
+          "https://github.com/Bamboosato/clip-tray/blob/5a62f148590400b6135a7ecb6a92b32a7f4ed8f7/src/utils/printClip.ts"
+        ],
+        "applicationUpdateDate": "2026-12-02",
+        "dateEvidence": {
+          "featureCommit": "6294595c35cf41c650f00c0bfcdd75455742b9f3",
+          "featureCommittedAt": "2026-12-02T02:28:20Z",
+          "timezone": "Asia/Tokyo",
+          "reason": "Single-image print/PDF feature commit date in JST, not the monitoring or site-edit date."
+        },
+        "usageEvidencePath": "docs/app-usage-evidence.json#repositories[clip-tray].printPdfEvidence",
+        "previousInventory": {
+          "verifiedAt": "2026-11-20",
+          "updatedAt": "2026-11-20",
+          "commit": "5c7f91c79afd290e9fe73fc5b1193d2dcb3c297a",
+          "commitUrl": "https://github.com/Bamboosato/clip-tray/commit/5c7f91c79afd290e9fe73fc5b1193d2dcb3c297a",
+          "sourceHead": "5c7f91c79afd290e9fe73fc5b1193d2dcb3c297a"
         }
       }
     },
