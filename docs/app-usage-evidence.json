@@ -4611,6 +4611,52 @@
           "No user-to-user note sharing or LINE integration.",
           "No verified iOS share receiving, exact Firebase deployment SHA, real-account save/restore/synchronization, or whole-note encryption."
         ]
+      },
+      "mobileListUnsavedEvidence": {
+        "proposalId": "secure-sync-memo-0c0a970420d6-cf5e28ce611e-mobile-list-unsaved",
+        "checkedAt": "2026-12-03",
+        "checkedAtTimezone": "Etc/UTC",
+        "siteBaseCommit": "3cef0e9ac138bb4654ea9cb438b23254b7fefb41",
+        "baseCommit": "0c0a970420d6f27f2ef7faa8cb6aa744c56add07",
+        "commit": "cf5e28ce611e283a4b7aba10d757c4b0356197fc",
+        "sourceReference": "https://github.com/Bamboosato/secure-sync-memo/pull/22",
+        "sourceUrls": [
+          "https://github.com/Bamboosato/secure-sync-memo/blob/cf5e28ce611e283a4b7aba10d757c4b0356197fc/src/App.tsx",
+          "https://github.com/Bamboosato/secure-sync-memo/blob/cf5e28ce611e283a4b7aba10d757c4b0356197fc/src/lib/draftState.ts"
+        ],
+        "scope": "Only the seven-file diff in PR #22; contemporaneous LINE changes are excluded.",
+        "confirmed": [
+          "The mobile editor List button calls handleBackToList. Unsaved edits prompt to keep editing, discard and return, or save and return during normal editing.",
+          "The save option is omitted while saving, decrypting, or when a decryption error exists. Returning after saving requires handleSaveNote to report success with no remaining changes.",
+          "draftState.ts compares drafts with the saved baseline; unchanged saved notes and untouched empty new drafts do not count as unsaved changes."
+        ],
+        "dateEvidence": {
+          "applicationUpdateDate": "2026-12-02",
+          "mergedAt": "2026-12-02T01:59:08Z",
+          "timezone": "Asia/Tokyo",
+          "source": "https://github.com/Bamboosato/secure-sync-memo/pull/22",
+          "reason": "PR #22 merged on December 2 at 10:59 JST; this is the user-facing change date."
+        },
+        "productionDeliveryEvidence": {
+          "url": "https://memo.bamboosato.com/",
+          "homepageHttpStatus": 200,
+          "assetUrl": "https://memo.bamboosato.com/assets/index-WOQ0YGX0.js",
+          "assetSha256": "0ef5ac6b355ebc9081caafa50b55063468d67ab67cf86cdcaddc0f947280050c",
+          "markers": [
+            "一覧に戻る前に保存しますか",
+            "編集を続ける",
+            "破棄して一覧へ",
+            "保存して一覧へ"
+          ],
+          "method": "Anonymous public HTTP and entry-script observations: the HTML references this script, which contains the four confirmation strings. Static delivery evidence only.",
+          "exactFullBuildMatchVerified": false,
+          "authenticatedOperationTested": false
+        },
+        "notVerified": [
+          "No physical device model, browser compatibility, or execution of every dialog option was verified.",
+          "No exact equivalence between the Git commit and all production assets was established.",
+          "No operating-system or browser Back behavior was tested; the description concerns the app List button."
+        ]
       }
     },
     {
