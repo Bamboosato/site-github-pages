@@ -581,6 +581,50 @@
       }
     },
     {
+      "name": "mandelbrot-explorer",
+      "appId": "mandelbrot-explorer",
+      "category": "visual-experimental",
+      "public": true,
+      "verifiedAt": "2026-12-08",
+      "githubUrl": "https://github.com/Bamboosato/mandelbrot-explorer",
+      "appUrl": "https://mandelbrot-explorer-b7701.web.app/",
+      "createdAt": "2026-12-04",
+      "updatedAt": "2026-12-07",
+      "commit": "17a59ec775b710d683dec8502cb053aaf740ce6b",
+      "commitUrl": "https://github.com/Bamboosato/mandelbrot-explorer/commit/17a59ec775b710d683dec8502cb053aaf740ce6b",
+      "readmeUrl": "https://github.com/Bamboosato/mandelbrot-explorer/blob/17a59ec775b710d683dec8502cb053aaf740ce6b/README.md",
+      "proposalId": "mandelbrot-explorer-initial-17a59ec775b7-public-listing",
+      "repositoryId": 1483158331,
+      "dateEvidence": {
+        "createdAt": {
+          "date": "2026-12-04",
+          "commit": "dc923b5bfd5bf9fbf84d2d471ce641ee56a09394",
+          "committedAt": "2026-12-04T02:27:08Z",
+          "url": "https://github.com/Bamboosato/mandelbrot-explorer/commit/dc923b5bfd5bf9fbf84d2d471ce641ee56a09394",
+          "reason": "Initial application implementation."
+        },
+        "updatedAt": {
+          "date": "2026-12-07",
+          "commit": "597e14e06f38d0993f200d27cfc1bc03de2549a8",
+          "committedAt": "2026-12-07T08:59:14Z",
+          "url": "https://github.com/Bamboosato/mandelbrot-explorer/commit/597e14e06f38d0993f200d27cfc1bc03de2549a8",
+          "reason": "Last user-facing source change: arrow-key fine adjustment for the Julia pin. Used for the initial listing update entry as well."
+        },
+        "headNote": "December 8 HEAD changes only README.md. Verification date is not an application update date. Dates and changed paths were checked through the GitHub API in this Cloud."
+      },
+      "implementationSources": [
+        "https://github.com/Bamboosato/mandelbrot-explorer/blob/17a59ec775b710d683dec8502cb053aaf740ce6b/README.md",
+        "https://github.com/Bamboosato/mandelbrot-explorer/blob/17a59ec775b710d683dec8502cb053aaf740ce6b/package.json",
+        "https://github.com/Bamboosato/mandelbrot-explorer/blob/17a59ec775b710d683dec8502cb053aaf740ce6b/src/app/page.tsx",
+        "https://github.com/Bamboosato/mandelbrot-explorer/blob/17a59ec775b710d683dec8502cb053aaf740ce6b/src/components/FractalExplorer.tsx",
+        "https://github.com/Bamboosato/mandelbrot-explorer/blob/17a59ec775b710d683dec8502cb053aaf740ce6b/src/utils/favoritesStorage.ts",
+        "https://github.com/Bamboosato/mandelbrot-explorer/blob/17a59ec775b710d683dec8502cb053aaf740ce6b/src/hooks/useWebGLFractal.ts",
+        "https://github.com/Bamboosato/mandelbrot-explorer/blob/17a59ec775b710d683dec8502cb053aaf740ce6b/firebase.json",
+        "https://github.com/Bamboosato/mandelbrot-explorer/blob/17a59ec775b710d683dec8502cb053aaf740ce6b/scripts/generate-sw.mjs"
+      ],
+      "note": "Public repository and main HEAD rechecked in the prepared site-github-pages Cloud. The public application URL is in the fixed README. Anonymous UI rendering evidence is inherited from the parent; this Cloud HTTP attempt was blocked by its outbound proxy. See app-usage-evidence.json for scope and limitations."
+    },
+    {
       "name": "markdown-knowledge-board",
       "category": "utilities",
       "public": true,
