@@ -6,7 +6,7 @@ slug: secure-sync-memo
 category: utilities
 description: "Googleログインとパスフレーズで使う、本文をブラウザーで暗号化してFirebaseに保存する個人用Markdownメモ。"
 createdAt: "2026-11-27"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-10"
 status: active
 tags: ["React","TypeScript","Firebase","PWA"]
 featured: false
@@ -31,6 +31,8 @@ usageNote: "Googleアカウントでログインし、パスフレーズで開�
 - 対応するOS・ブラウザーでインストールしたPWAへの、共有メニューからのテキスト取り込み
 
 スマートフォンでメモを編集中にアプリの「一覧」を押すと、未保存の変更がある場合に確認が出ます。通常は編集を続ける、変更を破棄して戻る、保存して戻るを選べます。
+
+スマートフォンのメモのプレビューで、左右にスワイプするか前後のボタンを押すと、一覧の順にメモを切り替えられます。編集中のスワイプでは切り替わりません。
 
 ## 特徴
 
