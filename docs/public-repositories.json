@@ -1690,13 +1690,13 @@
       "appId": "secure-sync-memo",
       "category": "utilities",
       "public": true,
-      "verifiedAt": "2026-12-03",
+      "verifiedAt": "2026-12-10",
       "githubUrl": "https://github.com/Bamboosato/secure-sync-memo",
       "appUrl": "https://memo.bamboosato.com/",
       "createdAt": "2026-11-27",
-      "updatedAt": "2026-12-02",
-      "commit": "cf5e28ce611e283a4b7aba10d757c4b0356197fc",
-      "commitUrl": "https://github.com/Bamboosato/secure-sync-memo/commit/cf5e28ce611e283a4b7aba10d757c4b0356197fc",
+      "updatedAt": "2026-12-10",
+      "commit": "f64ab11baf5aaf9cfaace0d0a8ac89417e3dc5d6",
+      "commitUrl": "https://github.com/Bamboosato/secure-sync-memo/commit/f64ab11baf5aaf9cfaace0d0a8ac89417e3dc5d6",
       "readmeUrl": "https://github.com/Bamboosato/secure-sync-memo/blob/05f61a436b9efb8895c240d9547d82097fa82a0d/README.md",
       "proposalId": "secure-sync-memo-initial-05f61a436b9e-public-listing",
       "siteBaseCommit": "5e92d15ad2bea43f629c29d8236e19956cb56e83",
@@ -1822,6 +1822,65 @@
           "updatedAt": "2026-11-30",
           "commit": "6681990c6318ce41762e6082ae37b4cd1430b0d5",
           "commitUrl": "https://github.com/Bamboosato/secure-sync-memo/commit/6681990c6318ce41762e6082ae37b4cd1430b0d5"
+        }
+      },
+      "mobilePreviewNavigationEvidence": {
+        "proposalId": "secure-sync-memo-a1268a1196f1-f64ab11baf5a-mobile-preview-navigation",
+        "checkedAt": "2026-12-10",
+        "checkedAtTimezone": "Etc/UTC",
+        "siteBaseCommit": "c6c1d08e1e0bc508b075e1e6e4e79d1746f4f353",
+        "baseCommit": "a1268a1196f1e802a9dcaa8e29bb986935065034",
+        "commit": "f64ab11baf5aaf9cfaace0d0a8ac89417e3dc5d6",
+        "sourceReference": "https://github.com/Bamboosato/secure-sync-memo/pull/25",
+        "sourceUrls": [
+          "https://github.com/Bamboosato/secure-sync-memo/blob/f64ab11baf5aaf9cfaace0d0a8ac89417e3dc5d6/src/App.tsx",
+          "https://github.com/Bamboosato/secure-sync-memo/blob/f64ab11baf5aaf9cfaace0d0a8ac89417e3dc5d6/src/components/NoteEditor.tsx",
+          "https://github.com/Bamboosato/secure-sync-memo/blob/f64ab11baf5aaf9cfaace0d0a8ac89417e3dc5d6/src/lib/noteSwipe.ts"
+        ],
+        "scope": "Mobile note preview navigation from PR #25 only; invite-only LINE functionality is excluded.",
+        "confirmed": [
+          "On mobile viewports, note previews support horizontal swipes and previous/next buttons labelled 前のメモへ and 次のメモへ. Navigation follows the filtered list order, with pinned notes before other notes; trash previews follow the trash list.",
+          "NoteEditor enables swiping only in preview mode with an existing selection and more than one note. Swiping does not switch notes while editing. The pager is omitted for new drafts or a list with one note.",
+          "getNoteNeighbors stops at the first and last notes without wrapping; adjacent-note navigation uses the existing unsaved-change check."
+        ],
+        "dateEvidence": {
+          "applicationUpdateDate": "2026-12-10",
+          "mergeCommittedAt": "2026-12-10T00:41:45Z",
+          "timezone": "Asia/Tokyo",
+          "source": "https://github.com/Bamboosato/secure-sync-memo/commit/f64ab11baf5aaf9cfaace0d0a8ac89417e3dc5d6",
+          "reason": "The merge commit is dated December 10 at 09:41 JST; the feature date is distinct from the evidence-check date."
+        },
+        "ciEvidence": {
+          "url": "https://github.com/Bamboosato/secure-sync-memo/actions/runs/48442014993",
+          "headSha": "f64ab11baf5aaf9cfaace0d0a8ac89417e3dc5d6",
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        "productionDeliveryEvidence": {
+          "assetUrl": "https://memo.bamboosato.com/assets/index-BWNUrvVd.js",
+          "assetHttpStatus": 200,
+          "assetSha256": "b4509089efe64ae22aa49a0b1f6d7267da34e4202d182c4fbf0361d1a1365c4d",
+          "markers": [
+            "mobile-note-pager",
+            "swipe-nav-indicator",
+            "前のメモへ",
+            "次のメモへ"
+          ],
+          "method": "Supplied anonymous public entry-script observation, carried forward for this change; not independently remeasured by this Cloud task. Static production code delivery only.",
+          "exactFullBuildMatchVerified": false,
+          "authenticatedOperationTested": false,
+          "physicalDeviceTested": false
+        },
+        "notVerified": [
+          "No exact equivalence between the merge commit and the complete production build was established.",
+          "No signed-in swipe or pager operation, physical device, or cross-browser behavior was tested."
+        ],
+        "previousInventory": {
+          "verifiedAt": "2026-12-03",
+          "updatedAt": "2026-12-02",
+          "commit": "cf5e28ce611e283a4b7aba10d757c4b0356197fc",
+          "commitUrl": "https://github.com/Bamboosato/secure-sync-memo/commit/cf5e28ce611e283a4b7aba10d757c4b0356197fc"
         }
       }
     },
