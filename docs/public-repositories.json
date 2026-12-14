@@ -1130,10 +1130,100 @@
       "appUrl": "https://turing-pattern-lab.vercel.app/",
       "homepageHttpStatus": 200,
       "createdAt": "2026-06-18",
-      "updatedAt": "2026-08-26",
-      "commit": "9662eab19b048ba5785285b09259ed3b314e6d50",
-      "commitUrl": "https://github.com/Bamboosato/turing-pattern-lab/commit/9662eab19b048ba5785285b09259ed3b314e6d50",
-      "readmeUrl": "https://github.com/Bamboosato/turing-pattern-lab/blob/main/README.md"
+      "updatedAt": "2026-12-14",
+      "commit": "576a9b4c7bc2aefb6e2c1b9181d8002c9e444d99",
+      "commitUrl": "https://github.com/Bamboosato/turing-pattern-lab/commit/576a9b4c7bc2aefb6e2c1b9181d8002c9e444d99",
+      "readmeUrl": "https://github.com/Bamboosato/turing-pattern-lab/blob/main/README.md",
+      "interactive3dViewsEvidence": {
+        "proposalId": "turing-pattern-lab-5c23a9fcc6a5-576a9b4c7bc2-interactive-3d-views",
+        "checkedAt": "2026-12-15",
+        "checkedAtTimezone": "Asia/Tokyo",
+        "siteBaseCommit": "f59e348e3f993e03250f95b1d7ac79628c695f2c",
+        "baseCommit": "5c23a9fcc6a546c328ff14eff58bdc4c47280789",
+        "commit": "576a9b4c7bc2aefb6e2c1b9181d8002c9e444d99",
+        "commitUrl": "https://github.com/Bamboosato/turing-pattern-lab/commit/576a9b4c7bc2aefb6e2c1b9181d8002c9e444d99",
+        "compareUrl": "https://github.com/Bamboosato/turing-pattern-lab/compare/5c23a9fcc6a546c328ff14eff58bdc4c47280789...576a9b4c7bc2aefb6e2c1b9181d8002c9e444d99",
+        "sourcePaths": [
+          "src/simulation/surface.ts",
+          "src/simulation/surfaceRenderer.ts",
+          "src/simulation/material.ts",
+          "src/presets/userPresets.ts",
+          "src/components/SurfaceControls.tsx"
+        ],
+        "sourceUrls": [
+          "https://github.com/Bamboosato/turing-pattern-lab/blob/576a9b4c7bc2aefb6e2c1b9181d8002c9e444d99/src/simulation/surface.ts",
+          "https://github.com/Bamboosato/turing-pattern-lab/blob/576a9b4c7bc2aefb6e2c1b9181d8002c9e444d99/src/simulation/surfaceRenderer.ts",
+          "https://github.com/Bamboosato/turing-pattern-lab/blob/576a9b4c7bc2aefb6e2c1b9181d8002c9e444d99/src/simulation/material.ts",
+          "https://github.com/Bamboosato/turing-pattern-lab/blob/576a9b4c7bc2aefb6e2c1b9181d8002c9e444d99/src/presets/userPresets.ts",
+          "https://github.com/Bamboosato/turing-pattern-lab/blob/576a9b4c7bc2aefb6e2c1b9181d8002c9e444d99/src/components/SurfaceControls.tsx"
+        ],
+        "sourceBlobs": [
+          {
+            "path": "src/simulation/surface.ts",
+            "blobSha": "05584b887d2a4fddd592d042623fc4054b6510ab"
+          },
+          {
+            "path": "src/simulation/surfaceRenderer.ts",
+            "blobSha": "2f3574cf6dc0121fcd68a9691d4e65c230983f30"
+          },
+          {
+            "path": "src/simulation/material.ts",
+            "blobSha": "39263cb9fd75fa4a34839f8d41804edf4714a752"
+          },
+          {
+            "path": "src/presets/userPresets.ts",
+            "blobSha": "11741c25599c6e08e656d8db52ed467fccc2fb44"
+          },
+          {
+            "path": "src/components/SurfaceControls.tsx",
+            "blobSha": "be8c5a084c8dcb1738abf997d4275dbc7883bb27"
+          }
+        ],
+        "applicationUpdateDate": "2026-12-14",
+        "dateEvidence": {
+          "timezone": "Asia/Tokyo",
+          "reason": "User-facing changes in the merged feature PRs and the verified production deployment were available on 2026-12-14 JST. Monitoring/site editing on 2026-12-15 JST is not the application update date.",
+          "pullRequests": [
+            {
+              "url": "https://github.com/Bamboosato/turing-pattern-lab/pull/27",
+              "mergedAt": "2026-12-14T06:57:04Z",
+              "mergeCommit": "02d96e62d9ac5663d50a8dbae69cd2bb5825da59",
+              "scope": "User-facing feature or interaction change."
+            },
+            {
+              "url": "https://github.com/Bamboosato/turing-pattern-lab/pull/28",
+              "mergedAt": "2026-12-14T07:53:30Z",
+              "mergeCommit": "4e4458f38d5f578d7b561dd5d285597e7a081cff",
+              "scope": "User-facing feature or interaction change."
+            },
+            {
+              "url": "https://github.com/Bamboosato/turing-pattern-lab/pull/29",
+              "mergedAt": "2026-12-14T08:52:35Z",
+              "mergeCommit": "576a9b4c7bc2aefb6e2c1b9181d8002c9e444d99",
+              "scope": "User-facing feature or interaction change."
+            }
+          ]
+        },
+        "productionEvidence": {
+          "sha": "576a9b4c7bc2aefb6e2c1b9181d8002c9e444d99",
+          "deploymentUrl": "https://vercel.com/bamboosato/turing-pattern-lab/ENiza1qLT9qFBaAAdKttfVZuWy2x",
+          "parentVerification": "Exact production deployment READY, inherited from the reserved proposal; no independent interaction test.",
+          "githubStatusUrl": "https://api.github.com/repos/Bamboosato/turing-pattern-lab/commits/576a9b4c7bc2aefb6e2c1b9181d8002c9e444d99/status",
+          "githubStatus": "success",
+          "githubStatusCreatedAt": "2026-12-14T08:52:48Z",
+          "independentlyVerified": "Current main SHA and its successful Vercel GitHub status match the reserved source SHA and deployment URL.",
+          "interactionTestPerformed": false
+        },
+        "confirmed": [
+          "Terrain, Torus and Sphere render the same 2D simulation state with Three.js; Draw paints back into that simulation.",
+          "Surface offers nine finishes. Glass is a visual finish, not a physical transmission/refraction claim.",
+          "Presets save settings including view and appearance, not the current simulated pattern or brush strokes. Existing optional sensor and permission descriptions remain unchanged."
+        ],
+        "notVerified": [
+          "No independent 3D drawing, preset restore, PNG content, sensor, real-device, iOS, performance, or long-duration interaction test in this task. No simulation on a 3D domain claim."
+        ]
+      },
+      "verifiedAt": "2026-12-15"
     },
     {
       "name": "3d-rain-viewer",
@@ -1395,18 +1485,18 @@
       "appId": "clip-tray",
       "category": "utilities",
       "public": true,
-      "verifiedAt": "2026-12-02",
+      "verifiedAt": "2026-12-15",
       "githubUrl": "https://github.com/Bamboosato/clip-tray",
       "appUrl": "https://clip-tray.bamboosato.com/",
       "homepageHttpStatus": 200,
       "homepageHttpStatusSource": "Parent Dot independent HTTP observation; Cloud retrieval remained blocked by its tunnel.",
-      "updatedAt": "2026-12-02",
-      "commit": "5a62f148590400b6135a7ecb6a92b32a7f4ed8f7",
-      "commitUrl": "https://github.com/Bamboosato/clip-tray/commit/5a62f148590400b6135a7ecb6a92b32a7f4ed8f7",
+      "updatedAt": "2026-12-14",
+      "commit": "65320ad5c27d9c27aad4bd747567f63253c321bc",
+      "commitUrl": "https://github.com/Bamboosato/clip-tray/commit/65320ad5c27d9c27aad4bd747567f63253c321bc",
       "readmeUrl": "https://github.com/Bamboosato/clip-tray/blob/95dfc7229d2e3e9924ce304c5f17dfb336366943/README.md",
       "proposalId": "clip-tray-initial-95dfc7229d2e-public-listing",
       "repositoryId": 1463637760,
-      "sourceHead": "5a62f148590400b6135a7ecb6a92b32a7f4ed8f7",
+      "sourceHead": "65320ad5c27d9c27aad4bd747567f63253c321bc",
       "dateEvidence": {
         "featureCommit": "08704195b122f5038b67c7c976a9f476ed7bc71b",
         "featureCommitDate": "2026-11-19T07:35:04Z",
@@ -1502,6 +1592,101 @@
           "commitUrl": "https://github.com/Bamboosato/clip-tray/commit/5c7f91c79afd290e9fe73fc5b1193d2dcb3c297a",
           "sourceHead": "5c7f91c79afd290e9fe73fc5b1193d2dcb3c297a"
         }
+      },
+      "phoneImageReceptionEvidence": {
+        "proposalId": "clip-tray-5a62f1485904-65320ad5c27d-phone-image-reception",
+        "checkedAt": "2026-12-15",
+        "checkedAtTimezone": "Asia/Tokyo",
+        "siteBaseCommit": "f59e348e3f993e03250f95b1d7ac79628c695f2c",
+        "baseCommit": "5a62f148590400b6135a7ecb6a92b32a7f4ed8f7",
+        "commit": "65320ad5c27d9c27aad4bd747567f63253c321bc",
+        "commitUrl": "https://github.com/Bamboosato/clip-tray/commit/65320ad5c27d9c27aad4bd747567f63253c321bc",
+        "compareUrl": "https://github.com/Bamboosato/clip-tray/compare/5a62f148590400b6135a7ecb6a92b32a7f4ed8f7...65320ad5c27d9c27aad4bd747567f63253c321bc",
+        "sourcePaths": [
+          "src/App.tsx",
+          "src/components/MobileReceiveModal.tsx",
+          "src/components/MobileSenderView.tsx",
+          "src/hooks/useTransferPeer.ts",
+          "src/utils/p2pTransfer.ts"
+        ],
+        "sourceUrls": [
+          "https://github.com/Bamboosato/clip-tray/blob/65320ad5c27d9c27aad4bd747567f63253c321bc/src/App.tsx",
+          "https://github.com/Bamboosato/clip-tray/blob/65320ad5c27d9c27aad4bd747567f63253c321bc/src/components/MobileReceiveModal.tsx",
+          "https://github.com/Bamboosato/clip-tray/blob/65320ad5c27d9c27aad4bd747567f63253c321bc/src/components/MobileSenderView.tsx",
+          "https://github.com/Bamboosato/clip-tray/blob/65320ad5c27d9c27aad4bd747567f63253c321bc/src/hooks/useTransferPeer.ts",
+          "https://github.com/Bamboosato/clip-tray/blob/65320ad5c27d9c27aad4bd747567f63253c321bc/src/utils/p2pTransfer.ts"
+        ],
+        "sourceBlobs": [
+          {
+            "path": "src/App.tsx",
+            "blobSha": "fc6f634bee431708dad57233e88da2f05444201b"
+          },
+          {
+            "path": "src/components/MobileReceiveModal.tsx",
+            "blobSha": "95ad9f01f60a5e210bc9dfa5820e2fcb1118a775"
+          },
+          {
+            "path": "src/components/MobileSenderView.tsx",
+            "blobSha": "1f4f83b12f63a988b4b8e936814681858f9ceb27"
+          },
+          {
+            "path": "src/hooks/useTransferPeer.ts",
+            "blobSha": "1d34b77be1f4ab3e4da990fb3159ba398ae07fc7"
+          },
+          {
+            "path": "src/utils/p2pTransfer.ts",
+            "blobSha": "3c482a2934da0ec8287e6c49f3d66d8d0b771d18"
+          }
+        ],
+        "applicationUpdateDate": "2026-12-14",
+        "dateEvidence": {
+          "timezone": "Asia/Tokyo",
+          "reason": "User-facing changes in the merged feature PRs and the verified production deployment were available on 2026-12-14 JST. Monitoring/site editing on 2026-12-15 JST is not the application update date.",
+          "pullRequests": [
+            {
+              "url": "https://github.com/Bamboosato/clip-tray/pull/2",
+              "mergedAt": "2026-12-14T01:48:16Z",
+              "mergeCommit": "cf16cce83e010399f8a24ba183e06f8099588e53",
+              "scope": "User-facing feature or interaction change."
+            },
+            {
+              "url": "https://github.com/Bamboosato/clip-tray/pull/3",
+              "mergedAt": "2026-12-14T02:47:51Z",
+              "mergeCommit": "43b90295c3935aed5e50459cd2a79cda9278201d",
+              "scope": "User-facing feature or interaction change."
+            },
+            {
+              "url": "https://github.com/Bamboosato/clip-tray/pull/4",
+              "mergedAt": "2026-12-14T03:09:49Z",
+              "mergeCommit": "a467d9d0827875072946e4affb49dd24ccd207f2",
+              "scope": "User-facing feature or interaction change."
+            },
+            {
+              "url": "https://github.com/Bamboosato/clip-tray/pull/5",
+              "mergedAt": "2026-12-14T03:58:34Z",
+              "mergeCommit": "65320ad5c27d9c27aad4bd747567f63253c321bc",
+              "scope": "Dependency-only follow-up; exact production SHA retaining the phone-transfer feature."
+            }
+          ]
+        },
+        "productionEvidence": {
+          "sha": "65320ad5c27d9c27aad4bd747567f63253c321bc",
+          "deploymentUrl": "https://vercel.com/bamboosato/clip-tray/A7KLqCuKSPz8Nwro5vQqUzstbsh2",
+          "parentVerification": "Exact production deployment READY, inherited from the reserved proposal; no independent interaction test.",
+          "githubStatusUrl": "https://api.github.com/repos/Bamboosato/clip-tray/commits/65320ad5c27d9c27aad4bd747567f63253c321bc/status",
+          "githubStatus": "success",
+          "githubStatusCreatedAt": "2026-12-14T03:58:54Z",
+          "independentlyVerified": "Current main SHA and its successful Vercel GitHub status match the reserved source SHA and deployment URL.",
+          "interactionTestPerformed": false
+        },
+        "confirmed": [
+          "PC receiver displays a QR code; the phone opens a sender-only view. Received images are saved to the selected desktop browser group.",
+          "PeerJS signaling and STUN require Internet access; image data transfers directly without TURN relay. Direct-connection failure guidance includes trying the same Wi-Fi network.",
+          "Existing desktop image library, browser storage, and standard print/PDF descriptions remain unchanged."
+        ],
+        "notVerified": [
+          "No independent phone/desktop transfer test, 4G/5G connectivity, iOS test, or offline transfer test in this task. No mobile image library or cloud-sync claim."
+        ]
       }
     },
     {

@@ -6,9 +6,9 @@ slug: turing-pattern-lab
 category: visual-experimental
 description: "Explore reaction-diffusion patterns by adjusting parameters in real time."
 createdAt: "2026-06-18"
-updatedAt: "2026-08-26"
+updatedAt: "2026-12-14"
 status: active
-tags: ["React","TypeScript","Canvas","MediaPipe"]
+tags: ["React","TypeScript","Canvas","MediaPipe","Three.js"]
 featured: false
 appUrl: https://turing-pattern-lab.vercel.app/
 githubUrl: https://github.com/Bamboosato/turing-pattern-lab
@@ -34,8 +34,10 @@ Adjust parameters such as Feed and Kill to observe reaction-diffusion patterns. 
 
 ## Design and usage
 
+View the same 2D reaction–diffusion pattern as terrain, a torus, or a sphere, and draw directly in those 3D views. Choose from nine surface finishes. Presets save settings, not the current pattern.
+
 Beyond manual controls, supported devices can use sensors, sound, or face movement as input. These inputs are optional and depend on browser capabilities and permissions.
 
 ## Technologies
 
-React, TypeScript, and Canvas provide the app, with MediaPipe Face Landmarker for face input.
+React, TypeScript, and Canvas provide the app, with Three.js for 3D views and MediaPipe Face Landmarker for face input.
