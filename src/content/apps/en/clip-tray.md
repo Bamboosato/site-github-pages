@@ -5,7 +5,7 @@ title: "ClipTray"
 slug: "clip-tray"
 category: "utilities"
 description: "Temporarily store screenshots and reference images, organize them into groups, and reuse them with text extraction and simple editing."
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-14"
 status: "active"
 tags: ["React","TypeScript","IndexedDB","Tesseract.js","PWA"]
 featured: false
@@ -32,6 +32,8 @@ Import screenshots and reference images by pasting, dropping files, or choosing 
 ## Design and usage
 
 Image processing and storage run in the browser. Automatic OCR is enabled by default and can be switched to manual operation. Review recognition results before using them.
+
+Show a QR code on the desktop receiver, then send an image from your phone and save it to the selected group in the desktop browser. Pairing requires an Internet connection. If a direct connection fails, try the same Wi-Fi network. The phone is a sender only; this is not cloud sync.
 
 Pinning excludes images from expiry cleanup and the clear-unpinned action; it does not prevent individual deletion or deletion of an entire group. Imported images may be resized and compressed, so keep originals separately.
 

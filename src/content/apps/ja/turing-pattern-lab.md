@@ -6,9 +6,9 @@ slug: turing-pattern-lab
 category: visual-experimental
 description: "反応拡散のパラメータを調整し、生まれる模様をリアルタイムに楽しむ実験。"
 createdAt: "2026-06-18"
-updatedAt: "2026-08-26"
+updatedAt: "2026-12-14"
 status: active
-tags: ["React","TypeScript","Canvas","MediaPipe"]
+tags: ["React","TypeScript","Canvas","MediaPipe","Three.js"]
 featured: false
 appUrl: https://turing-pattern-lab.vercel.app/
 githubUrl: https://github.com/Bamboosato/turing-pattern-lab
@@ -34,8 +34,10 @@ Feed・Killなどのパラメータを変更し、反応拡散から生まれる
 
 ## 特徴
 
+同じ2D反応拡散の模様を地形・トーラス・球体に表示し、3D表示でも直接描画できます。Surfaceで9種の質感を選べます。プリセットは設定を保存し、描いた模様自体は保存しません。
+
 手動調整に加え、対応する端末ではセンサーや音、顔の動きを入力にできます。これらの入力は任意で、ブラウザーの対応と権限の許可に依存します。
 
 ## 技術構成
 
-React・TypeScriptとCanvasで構成し、顔を使う操作にはMediaPipe Face Landmarkerを使用します。
+React・TypeScriptとCanvasで構成し、3D表示にはThree.js、顔を使う操作にはMediaPipe Face Landmarkerを使用します。
