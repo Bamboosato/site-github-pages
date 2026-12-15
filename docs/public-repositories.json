@@ -1130,9 +1130,9 @@
       "appUrl": "https://turing-pattern-lab.vercel.app/",
       "homepageHttpStatus": 200,
       "createdAt": "2026-06-18",
-      "updatedAt": "2026-12-14",
-      "commit": "576a9b4c7bc2aefb6e2c1b9181d8002c9e444d99",
-      "commitUrl": "https://github.com/Bamboosato/turing-pattern-lab/commit/576a9b4c7bc2aefb6e2c1b9181d8002c9e444d99",
+      "updatedAt": "2026-12-15",
+      "commit": "49403596928a19ac11ec3ba85626b4b4db8dbe8a",
+      "commitUrl": "https://github.com/Bamboosato/turing-pattern-lab/commit/49403596928a19ac11ec3ba85626b4b4db8dbe8a",
       "readmeUrl": "https://github.com/Bamboosato/turing-pattern-lab/blob/main/README.md",
       "interactive3dViewsEvidence": {
         "proposalId": "turing-pattern-lab-5c23a9fcc6a5-576a9b4c7bc2-interactive-3d-views",
@@ -1223,7 +1223,68 @@
           "No independent 3D drawing, preset restore, PNG content, sensor, real-device, iOS, performance, or long-duration interaction test in this task. No simulation on a 3D domain claim."
         ]
       },
-      "verifiedAt": "2026-12-15"
+      "verifiedAt": "2026-12-16",
+      "cameraReflectionsEvidence": {
+        "proposalId": "turing-pattern-lab-576a9b4c7bc2-49403596928a-camera-reflections",
+        "updateId": "turing-pattern-lab-camera-reflections-2026-12-15",
+        "checkedAt": "2026-12-16",
+        "checkedAtTimezone": "Asia/Tokyo",
+        "siteBaseCommit": "8c0e11d160f226de1b04244ba6fc7a05e0837d1e",
+        "baseCommit": "576a9b4c7bc2aefb6e2c1b9181d8002c9e444d99",
+        "commit": "49403596928a19ac11ec3ba85626b4b4db8dbe8a",
+        "commitUrl": "https://github.com/Bamboosato/turing-pattern-lab/commit/49403596928a19ac11ec3ba85626b4b4db8dbe8a",
+        "compareUrl": "https://github.com/Bamboosato/turing-pattern-lab/compare/576a9b4c7bc2aefb6e2c1b9181d8002c9e444d99...49403596928a19ac11ec3ba85626b4b4db8dbe8a",
+        "sourcePaths": [
+          "README.md",
+          "src/components/CameraPanel.tsx",
+          "src/simulation/surfaceRenderer.ts"
+        ],
+        "sourceUrls": [
+          "https://github.com/Bamboosato/turing-pattern-lab/blob/49403596928a19ac11ec3ba85626b4b4db8dbe8a/README.md",
+          "https://github.com/Bamboosato/turing-pattern-lab/blob/49403596928a19ac11ec3ba85626b4b4db8dbe8a/src/components/CameraPanel.tsx",
+          "https://github.com/Bamboosato/turing-pattern-lab/blob/49403596928a19ac11ec3ba85626b4b4db8dbe8a/src/simulation/surfaceRenderer.ts"
+        ],
+        "sourceBlobs": [
+          {
+            "path": "README.md",
+            "blobSha": "4eaa8143d05861316b3bcf3ebb803a1b9ad49fa5"
+          },
+          {
+            "path": "src/components/CameraPanel.tsx",
+            "blobSha": "71c635c646a4444774f46440a1f16750b356b0b2"
+          },
+          {
+            "path": "src/simulation/surfaceRenderer.ts",
+            "blobSha": "4b4ab9d5900dc8983442be7ded2182fcadba56fe"
+          }
+        ],
+        "applicationUpdateDate": "2026-12-15",
+        "dateEvidence": {
+          "timezone": "Asia/Tokyo",
+          "pullRequestUrl": "https://github.com/Bamboosato/turing-pattern-lab/pull/30",
+          "mergedAt": "2026-12-15T00:08:31Z",
+          "mergeCommit": "49403596928a19ac11ec3ba85626b4b4db8dbe8a",
+          "reason": "The user-facing camera reflection change was released on 2026-12-15 JST. The source verification date is not the application update date."
+        },
+        "deploymentEvidence": {
+          "sha": "49403596928a19ac11ec3ba85626b4b4db8dbe8a",
+          "deploymentUrl": "https://vercel.com/bamboosato/turing-pattern-lab/BCSWjKKASaEqZ6rRtvxushi67ckq",
+          "previouslyVerified": "Exact production deployment READY; the public entry-page bundle contains Reflection strength, the saved-PNG exclusion text, and Eye interaction. These are release and bundle checks, not camera interaction tests.",
+          "githubStatusUrl": "https://api.github.com/repos/Bamboosato/turing-pattern-lab/commits/49403596928a19ac11ec3ba85626b4b4db8dbe8a/status",
+          "githubStatus": "success",
+          "independentlyVerified": "The fixed commit Vercel status is success and points to the same deployment URL.",
+          "interactionTestPerformed": false
+        },
+        "confirmed": [
+          "CameraPanel starts off, requests camera permission only after an action, and offers Reflection in 3D separately from Eye interaction in 2D.",
+          "In supported 3D views, live camera video is passed to an on-device Three.js VideoTexture. Reflection strength and blur are adjustable.",
+          "surfaceRenderer.capture temporarily sets reflection strength to zero for PNG capture and restores it afterward, excluding camera imagery from saved PNGs.",
+          "The 3D reflection path does not call startEyeTracking or download a face detection model. This does not establish offline support."
+        ],
+        "notVerified": [
+          "Camera permission grant/denial, real live-video reflections, actual saved PNG contents, camera switching, eye tracking, real devices, cross-browser behavior, performance, and offline use were not tested in this content task."
+        ]
+      }
     },
     {
       "name": "3d-rain-viewer",
