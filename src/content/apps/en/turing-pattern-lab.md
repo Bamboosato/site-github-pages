@@ -6,7 +6,7 @@ slug: turing-pattern-lab
 category: visual-experimental
 description: "Explore reaction-diffusion patterns by adjusting parameters in real time."
 createdAt: "2026-06-18"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-15"
 status: active
 tags: ["React","TypeScript","Canvas","MediaPipe","Three.js"]
 featured: false
@@ -14,7 +14,7 @@ appUrl: https://turing-pattern-lab.vercel.app/
 githubUrl: https://github.com/Bamboosato/turing-pattern-lab
 access: open
 usageFeatures: ["on-device-processing","no-registration"]
-usageNote: "Reaction-diffusion rendering runs on your device. Optional face, audio and motion controls need supported features and permissions. Downloading the face detection model uses a network connection."
+usageNote: "Reaction-diffusion rendering runs on your device. Optional camera reflections and face, audio and motion controls need supported features and permissions. Eye interaction in 2D downloads a face detection model using a network connection. Camera reflections in 3D do not need that model."
 heroImage:
   src: /apps/turing-pattern-lab/hero.webp
   alt: "Illustration of a Zebra pattern generated with the implemented Gray-Scott simulation, alongside Feed 0.0220 and Kill 0.0510 settings in dark green and pale cream."
@@ -35,6 +35,8 @@ Adjust parameters such as Feed and Kill to observe reaction-diffusion patterns. 
 ## Design and usage
 
 View the same 2D reaction–diffusion pattern as terrain, a torus, or a sphere, and draw directly in those 3D views. Choose from nine surface finishes. Presets save settings, not the current pattern.
+
+On supported devices, turn on Camera Reflection in a 3D view to reflect live camera video on the surface and adjust its strength and blur. The camera is off by default and requires permission. The video is processed on the device and excluded from saved PNGs. This is separate from eye interaction in 2D.
 
 Beyond manual controls, supported devices can use sensors, sound, or face movement as input. These inputs are optional and depend on browser capabilities and permissions.
 
