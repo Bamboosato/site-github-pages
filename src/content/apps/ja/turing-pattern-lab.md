@@ -6,7 +6,7 @@ slug: turing-pattern-lab
 category: visual-experimental
 description: "反応拡散のパラメータを調整し、生まれる模様をリアルタイムに楽しむ実験。"
 createdAt: "2026-06-18"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-16"
 status: active
 tags: ["React","TypeScript","Canvas","MediaPipe","Three.js"]
 featured: false
@@ -34,7 +34,7 @@ Feed・Killなどのパラメータを変更し、反応拡散から生まれる
 
 ## 特徴
 
-同じ2D反応拡散の模様を地形・トーラス・球体に表示し、3D表示でも直接描画できます。Surfaceで9種の質感を選べます。プリセットは設定を保存し、描いた模様自体は保存しません。
+同じ2Dの反応拡散模様を、地形・トーラス・球体に加え、円柱・カプセル・トーラス結び目の計6形状に表示できます。サムネイルや前後ボタンで切り替えられます。3D表示でも直接描画できます。Surfaceで9種の質感を選べます。プリセットは設定を保存し、描いた模様自体は保存しません。
 
 3D表示では、対応環境でCameraのReflectionをオンにすると、カメラ映像を表面の反射として表示でき、強さとぼかしを調整できます。カメラは初期状態オフで、権限が必要です。映像は端末内で処理し、保存するPNGには含めません。2Dの目での操作（Eye interaction）とは別です。
 

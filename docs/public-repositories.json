@@ -1130,9 +1130,9 @@
       "appUrl": "https://turing-pattern-lab.vercel.app/",
       "homepageHttpStatus": 200,
       "createdAt": "2026-06-18",
-      "updatedAt": "2026-12-15",
-      "commit": "49403596928a19ac11ec3ba85626b4b4db8dbe8a",
-      "commitUrl": "https://github.com/Bamboosato/turing-pattern-lab/commit/49403596928a19ac11ec3ba85626b4b4db8dbe8a",
+      "updatedAt": "2026-12-16",
+      "commit": "01bd5d86d393f080955b8d2606712e4786843b78",
+      "commitUrl": "https://github.com/Bamboosato/turing-pattern-lab/commit/01bd5d86d393f080955b8d2606712e4786843b78",
       "readmeUrl": "https://github.com/Bamboosato/turing-pattern-lab/blob/main/README.md",
       "interactive3dViewsEvidence": {
         "proposalId": "turing-pattern-lab-5c23a9fcc6a5-576a9b4c7bc2-interactive-3d-views",
@@ -1223,7 +1223,7 @@
           "No independent 3D drawing, preset restore, PNG content, sensor, real-device, iOS, performance, or long-duration interaction test in this task. No simulation on a 3D domain claim."
         ]
       },
-      "verifiedAt": "2026-12-16",
+      "verifiedAt": "2026-12-17",
       "cameraReflectionsEvidence": {
         "proposalId": "turing-pattern-lab-576a9b4c7bc2-49403596928a-camera-reflections",
         "updateId": "turing-pattern-lab-camera-reflections-2026-12-15",
@@ -1283,6 +1283,58 @@
         ],
         "notVerified": [
           "Camera permission grant/denial, real live-video reflections, actual saved PNG contents, camera switching, eye tracking, real devices, cross-browser behavior, performance, and offline use were not tested in this content task."
+        ]
+      },
+      "sixShapeGalleryEvidence": {
+        "proposalId": "turing-pattern-lab-49403596928a-01bd5d86d393-six-shape-gallery",
+        "updateId": "turing-pattern-lab-six-shape-gallery-2026-12-16",
+        "checkedAt": "2026-12-17",
+        "checkedAtTimezone": "Asia/Tokyo",
+        "siteBaseCommit": "e37c6334136d7a709e1b82c06125eea4b467b1cc",
+        "baseCommit": "49403596928a19ac11ec3ba85626b4b4db8dbe8a",
+        "commit": "01bd5d86d393f080955b8d2606712e4786843b78",
+        "commitUrl": "https://github.com/Bamboosato/turing-pattern-lab/commit/01bd5d86d393f080955b8d2606712e4786843b78",
+        "compareUrl": "https://github.com/Bamboosato/turing-pattern-lab/compare/49403596928a19ac11ec3ba85626b4b4db8dbe8a...01bd5d86d393f080955b8d2606712e4786843b78",
+        "sourcePaths": [
+          "README.md",
+          "src/components/ShapePicker.tsx",
+          "src/simulation/surface.ts",
+          "src/simulation/surfaceGeometry.ts",
+          "src/simulation/surfaceRenderer.ts",
+          "src/presets/userPresets.ts"
+        ],
+        "sourceUrls": [
+          "https://github.com/Bamboosato/turing-pattern-lab/blob/01bd5d86d393f080955b8d2606712e4786843b78/README.md",
+          "https://github.com/Bamboosato/turing-pattern-lab/blob/01bd5d86d393f080955b8d2606712e4786843b78/src/components/ShapePicker.tsx",
+          "https://github.com/Bamboosato/turing-pattern-lab/blob/01bd5d86d393f080955b8d2606712e4786843b78/src/simulation/surface.ts",
+          "https://github.com/Bamboosato/turing-pattern-lab/blob/01bd5d86d393f080955b8d2606712e4786843b78/src/simulation/surfaceGeometry.ts",
+          "https://github.com/Bamboosato/turing-pattern-lab/blob/01bd5d86d393f080955b8d2606712e4786843b78/src/simulation/surfaceRenderer.ts",
+          "https://github.com/Bamboosato/turing-pattern-lab/blob/01bd5d86d393f080955b8d2606712e4786843b78/src/presets/userPresets.ts"
+        ],
+        "applicationUpdateDate": "2026-12-16",
+        "dateEvidence": {
+          "timezone": "Asia/Tokyo",
+          "pullRequestUrl": "https://github.com/Bamboosato/turing-pattern-lab/pull/31",
+          "mergedAt": "2026-12-16T00:42:28Z",
+          "mergeCommit": "01bd5d86d393f080955b8d2606712e4786843b78",
+          "reason": "User-facing release on 2026-12-16 JST; source verification on 2026-12-17 JST is not the application update date."
+        },
+        "deploymentEvidence": {
+          "sha": "01bd5d86d393f080955b8d2606712e4786843b78",
+          "deploymentUrl": "https://vercel.com/bamboosato/turing-pattern-lab/8cVtk6go4D6RvTp7B9YTHTJhsxGU",
+          "productionAlias": "https://turing-pattern-lab.vercel.app/",
+          "parentVerification": "Exact production deployment READY, anonymous HTTP 200 and shape labels in the delivered JavaScript verified in the parent task.",
+          "githubStatusUrl": "https://api.github.com/repos/Bamboosato/turing-pattern-lab/commits/01bd5d86d393f080955b8d2606712e4786843b78/status",
+          "githubStatus": "success",
+          "independentlyVerified": "Fixed commit Vercel status is success and points to the same deployment URL.",
+          "interactionTestPerformed": false
+        },
+        "confirmed": [
+          "The fixed source adds Cylinder, Capsule and Torus Knot to Terrain, Torus and Sphere. All six shapes display the same 2D reaction-diffusion simulation.",
+          "ShapePicker provides fixed thumbnails and previous/next buttons. Existing direct drawing, nine finishes, settings-only presets, camera reflections and PNG exclusions are retained."
+        ],
+        "notVerified": [
+          "No independent shape switching, drawing, camera permission/reflection, saved PNG content, preset restore, real-device, cross-browser, performance or offline test. No reaction-diffusion simulation in a 3D volume claim."
         ]
       }
     },
@@ -2178,6 +2230,72 @@
       },
       "usageEvidencePath": "docs/app-usage-evidence.json#repositories[docklet]",
       "note": "Windows desktop listing with Windows x64 installer distribution. No browser appUrl. Pinned source and release metadata only; no installer download, signature verification or execution."
+    },
+    {
+      "name": "fractal-lab",
+      "appId": "fractal-lab",
+      "repositoryId": 1481446880,
+      "category": "visual-experimental",
+      "public": true,
+      "verifiedAt": "2026-12-17",
+      "githubUrl": "https://github.com/Bamboosato/fractal-lab",
+      "appUrl": "https://fractal-lab-blue.vercel.app/",
+      "homepageHttpStatus": 200,
+      "createdAt": "2026-12-03",
+      "updatedAt": "2026-12-08",
+      "version": "v0.60",
+      "commitUrl": "https://github.com/Bamboosato/fractal-lab/commit/322b868f7e2d45249acb6f9c7c2f087cf5f813ea",
+      "readmeUrl": "https://github.com/Bamboosato/fractal-lab/blob/322b868f7e2d45249acb6f9c7c2f087cf5f813ea/README.md",
+      "proposalId": "fractal-lab-initial-322b868f7e2d-public-listing",
+      "siteBaseCommit": "e37c6334136d7a709e1b82c06125eea4b467b1cc",
+      "commit": "322b868f7e2d45249acb6f9c7c2f087cf5f813ea",
+      "checkedAt": "2026-12-17",
+      "checkedAtTimezone": "Asia/Tokyo",
+      "sourcePaths": [
+        "README.md",
+        "docs/releases/v0.60.md",
+        "src/ui/App.tsx",
+        "src/ui/LinkView.tsx",
+        "src/ui/usePwa.ts",
+        "package.json"
+      ],
+      "sourceUrls": [
+        "https://github.com/Bamboosato/fractal-lab/blob/322b868f7e2d45249acb6f9c7c2f087cf5f813ea/README.md",
+        "https://github.com/Bamboosato/fractal-lab/blob/322b868f7e2d45249acb6f9c7c2f087cf5f813ea/docs/releases/v0.60.md",
+        "https://github.com/Bamboosato/fractal-lab/blob/322b868f7e2d45249acb6f9c7c2f087cf5f813ea/src/ui/App.tsx",
+        "https://github.com/Bamboosato/fractal-lab/blob/322b868f7e2d45249acb6f9c7c2f087cf5f813ea/src/ui/LinkView.tsx",
+        "https://github.com/Bamboosato/fractal-lab/blob/322b868f7e2d45249acb6f9c7c2f087cf5f813ea/src/ui/usePwa.ts",
+        "https://github.com/Bamboosato/fractal-lab/blob/322b868f7e2d45249acb6f9c7c2f087cf5f813ea/package.json"
+      ],
+      "dateEvidence": {
+        "timezone": "Asia/Tokyo",
+        "repositoryCreatedAt": "2026-12-03T00:13:30Z",
+        "applicationCreatedDate": "2026-12-03",
+        "applicationUpdateDate": "2026-12-08",
+        "pullRequestUrl": "https://github.com/Bamboosato/fractal-lab/pull/35",
+        "mergedAt": "2026-12-08T06:57:27Z",
+        "mergeCommit": "322b868f7e2d45249acb6f9c7c2f087cf5f813ea",
+        "reason": "Creation uses the public repository creation date; updatedAt and initial history use the actual application release date, not the listing verification date."
+      },
+      "deploymentEvidence": {
+        "sha": "322b868f7e2d45249acb6f9c7c2f087cf5f813ea",
+        "deploymentUrl": "https://vercel.com/bamboosato/fractal-lab/2R6CCSuhxFQ5Zzcy2Fyc6kbDKCyY",
+        "productionAlias": "https://fractal-lab-blue.vercel.app/",
+        "parentVerification": "Exact production deployment READY, anonymous HTTP 200 and Mandelbrot/Julia labels in the delivered asset verified in the parent task.",
+        "githubStatusUrl": "https://api.github.com/repos/Bamboosato/fractal-lab/commits/322b868f7e2d45249acb6f9c7c2f087cf5f813ea/status",
+        "githubStatus": "pending",
+        "githubStatuses": [],
+        "independentlyVerified": "The public repository metadata, merged PR #35 and fixed source were independently checked. The GitHub combined status has no individual statuses and does not independently corroborate the deployment.",
+        "interactionTestPerformed": false
+      },
+      "notVerified": [
+        "No independent production interaction, PNG content, network capture, offline restart, PWA installation/update, iOS, cross-browser or performance test. High-resolution limits vary by renderer, device and conditions; no universal high-resolution support claim."
+      ],
+      "publicVisibilityEvidence": {
+        "url": "https://api.github.com/repos/Bamboosato/fractal-lab",
+        "private": false,
+        "method": "Public GitHub repository metadata independently checked in this Cloud task."
+      }
     }
   ]
 }
