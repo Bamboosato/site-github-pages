@@ -6,7 +6,7 @@ slug: turing-pattern-lab
 category: visual-experimental
 description: "Explore reaction-diffusion patterns by adjusting parameters in real time."
 createdAt: "2026-06-18"
-updatedAt: "2026-12-15"
+updatedAt: "2026-12-16"
 status: active
 tags: ["React","TypeScript","Canvas","MediaPipe","Three.js"]
 featured: false
@@ -34,7 +34,7 @@ Adjust parameters such as Feed and Kill to observe reaction-diffusion patterns. 
 
 ## Design and usage
 
-View the same 2D reaction–diffusion pattern as terrain, a torus, or a sphere, and draw directly in those 3D views. Choose from nine surface finishes. Presets save settings, not the current pattern.
+View the same 2D reaction–diffusion pattern on six shapes: Terrain, Torus, Sphere, Cylinder, Capsule and Torus Knot. Switch using thumbnails or the previous and next buttons. You can also draw directly in the 3D views. Choose from nine surface finishes. Presets save settings, not the current pattern.
 
 On supported devices, turn on Camera Reflection in a 3D view to reflect live camera video on the surface and adjust its strength and blur. The camera is off by default and requires permission. The video is processed on the device and excluded from saved PNGs. This is separate from eye interaction in 2D.
 
