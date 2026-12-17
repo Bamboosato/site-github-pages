@@ -1313,6 +1313,81 @@
       }
     },
     {
+      "name": "mandelbrot-explorer",
+      "appId": "mandelbrot-explorer",
+      "commit": "17a59ec775b710d683dec8502cb053aaf740ce6b",
+      "checkedAt": "2026-12-08",
+      "checkedAtTimezone": "Etc/UTC",
+      "proposalId": "mandelbrot-explorer-initial-17a59ec775b7-public-listing",
+      "siteBaseCommit": "c6c1d08e1e0bc508b075e1e6e4e79d1746f4f353",
+      "sourcePaths": [
+        "README.md",
+        "package.json",
+        "src/app/page.tsx",
+        "src/components/FractalExplorer.tsx",
+        "src/utils/favoritesStorage.ts",
+        "src/hooks/useWebGLFractal.ts",
+        "firebase.json",
+        "scripts/generate-sw.mjs"
+      ],
+      "sourceUrls": [
+        "https://github.com/Bamboosato/mandelbrot-explorer/blob/17a59ec775b710d683dec8502cb053aaf740ce6b/README.md",
+        "https://github.com/Bamboosato/mandelbrot-explorer/blob/17a59ec775b710d683dec8502cb053aaf740ce6b/package.json",
+        "https://github.com/Bamboosato/mandelbrot-explorer/blob/17a59ec775b710d683dec8502cb053aaf740ce6b/src/app/page.tsx",
+        "https://github.com/Bamboosato/mandelbrot-explorer/blob/17a59ec775b710d683dec8502cb053aaf740ce6b/src/components/FractalExplorer.tsx",
+        "https://github.com/Bamboosato/mandelbrot-explorer/blob/17a59ec775b710d683dec8502cb053aaf740ce6b/src/utils/favoritesStorage.ts",
+        "https://github.com/Bamboosato/mandelbrot-explorer/blob/17a59ec775b710d683dec8502cb053aaf740ce6b/src/hooks/useWebGLFractal.ts",
+        "https://github.com/Bamboosato/mandelbrot-explorer/blob/17a59ec775b710d683dec8502cb053aaf740ce6b/firebase.json",
+        "https://github.com/Bamboosato/mandelbrot-explorer/blob/17a59ec775b710d683dec8502cb053aaf740ce6b/scripts/generate-sw.mjs"
+      ],
+      "access": "open",
+      "usageFeatures": [
+        "no-registration"
+      ],
+      "method": "Fixed public-source review in the prepared site-github-pages Cloud. Anonymous production UI rendering is parent-thread evidence, distinguished from this Cloud source review and local listing checks. No application build or feature-operation tests were run.",
+      "confirmed": [
+        "page.tsx directly renders FractalExplorer. FractalExplorer implements point selection, Mandelbrot/Julia split views, preset navigation, palette and iteration controls without an authentication gate. package.json contains Next.js, React and TypeScript dependencies.",
+        "FractalExplorer connects the selected Mandelbrot point to the Julia configuration and exposes save/recall handlers for favorite views. favoritesStorage.ts reads and writes the current browser localStorage; no cross-device storage claim is made.",
+        "useWebGLFractal.ts obtains a WebGL context for drawing. firebase.json serves the out directory with Firebase Hosting; the fixed README identifies the public application URL.",
+        "generate-sw.mjs generates precache and runtime-cache handlers. Source presence alone is not treated as proof of offline operation and offline-after-setup is not listed."
+      ],
+      "notVerified": [
+        "Exact hosted Git SHA and whole-tree equivalence to the fixed source are unverified.",
+        "Production feature operations, favorite save/reload, PNG output contents, offline behavior, installation, real devices, cross-browser behavior and performance were not tested.",
+        "This Cloud could not repeat production UI/HTTP verification: the outbound proxy rejected the HTTPS CONNECT with 403. This is an environment restriction, not a measured application HTTP status.",
+        "No network capture or exhaustive authentication/security audit was performed. no-registration is scoped to anonymous UI entry and the fixed-source core exploration paths."
+      ],
+      "dateEvidence": {
+        "createdAt": {
+          "date": "2026-12-04",
+          "commit": "dc923b5bfd5bf9fbf84d2d471ce641ee56a09394",
+          "committedAt": "2026-12-04T02:27:08Z",
+          "url": "https://github.com/Bamboosato/mandelbrot-explorer/commit/dc923b5bfd5bf9fbf84d2d471ce641ee56a09394",
+          "reason": "Initial application implementation."
+        },
+        "updatedAt": {
+          "date": "2026-12-07",
+          "commit": "597e14e06f38d0993f200d27cfc1bc03de2549a8",
+          "committedAt": "2026-12-07T08:59:14Z",
+          "url": "https://github.com/Bamboosato/mandelbrot-explorer/commit/597e14e06f38d0993f200d27cfc1bc03de2549a8",
+          "reason": "Last user-facing source change: arrow-key fine adjustment for the Julia pin. Used for the initial listing update entry as well."
+        },
+        "headNote": "December 8 HEAD changes only README.md. Verification date is not an application update date. Dates and changed paths were checked through the GitHub API in this Cloud."
+      },
+      "productionDeliveryEvidence": {
+        "source": "parent-thread handoff",
+        "checkedAt": "2026-12-08",
+        "url": "https://mandelbrot-explorer-b7701.web.app/",
+        "method": "Parent reports anonymous Chrome rendered Fractal Explorer UI, including split views, presets, favorites, palette and automatic iteration controls. This is not a repeated observation in this Cloud.",
+        "scope": "Anonymous UI entry only; operation success and hosted SHA are not established."
+      },
+      "cloudPublicEntryAttempt": {
+        "checkedAt": "2026-12-08",
+        "method": "curl -I with a 20-second timeout against the public application URL",
+        "result": "HTTPS CONNECT tunnel rejected with proxy HTTP 403; application response and browser rendering not measured."
+      }
+    },
+    {
       "name": "markdown-knowledge-board",
       "commit": "2c2f9b5cbf4c129094e892964e125e89fcb0272e",
       "sourcePaths": [
