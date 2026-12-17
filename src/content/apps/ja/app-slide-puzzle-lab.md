@@ -6,7 +6,7 @@ slug: app-slide-puzzle-lab
 category: visual-experimental
 description: "好きな写真をスライドパズルにして、記録やリプレイで遊び方を振り返るアプリ。"
 createdAt: "2026-09-24"
-updatedAt: "2026-10-15"
+updatedAt: "2026-12-17"
 status: active
 tags: ["React","TypeScript","Canvas","PWA"]
 featured: false
@@ -36,6 +36,8 @@ heroImage:
 ## 特徴
 
 画像はCanvasで処理します。解ける配置にシャッフルし、タブが非表示になるとタイマーを停止します。最短手数は探索で確定した値と参考評価を区別し、大きな盤面や探索時間の上限では参考値を使用します。初回のオンライン準備後はPWAのオフライン機能を利用できます。
+
+4×4の一部の初期配置で、最短手数が実際より多く表示される問題を修正しました。探索で正確な手数を確定できない場合は、引き続き下限を表示します。
 
 ## 技術構成
 

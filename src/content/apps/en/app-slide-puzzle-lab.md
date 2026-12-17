@@ -6,7 +6,7 @@ slug: app-slide-puzzle-lab
 category: visual-experimental
 description: "Make a sliding puzzle from a photo and revisit your progress through records and replays."
 createdAt: "2026-09-24"
-updatedAt: "2026-10-15"
+updatedAt: "2026-12-17"
 status: active
 tags: ["React","TypeScript","Canvas","PWA"]
 featured: false
@@ -36,6 +36,8 @@ Crop a photo into a square and play a sliding puzzle from 3×3 to 6×6. Restore 
 ## Design and usage
 
 Images are processed with Canvas. Shuffles remain solvable, and the timer pauses when the tab is hidden. Confirmed shortest paths are distinguished from reference estimates; larger boards and search timeouts use estimates. PWA support enables offline use after initial online setup.
+
+Fixed an issue where some 4×4 starting layouts could show a shortest move count higher than the actual minimum. When the search cannot confirm an exact count, the app still displays a lower bound.
 
 ## Technologies
 

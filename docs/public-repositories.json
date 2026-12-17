@@ -71,17 +71,19 @@
       "appUrl": "https://app-slide-puzzle-lab.vercel.app/",
       "homepageHttpStatus": 200,
       "createdAt": "2026-09-24",
-      "updatedAt": "2026-10-15",
-      "commit": "9ff186f036ba9528e3c485b1bbddb3eb1b1904ca",
-      "commitUrl": "https://github.com/Bamboosato/app-slide-puzzle-lab/commit/9ff186f036ba9528e3c485b1bbddb3eb1b1904ca",
+      "updatedAt": "2026-12-17",
+      "commit": "b998d56616ce2d5aaa0ec694b8a94c9c88735f78",
+      "commitUrl": "https://github.com/Bamboosato/app-slide-puzzle-lab/commit/b998d56616ce2d5aaa0ec694b8a94c9c88735f78",
       "readmeUrl": "https://github.com/Bamboosato/app-slide-puzzle-lab/blob/main/README.md",
       "implementationSources": [
         "https://github.com/Bamboosato/app-slide-puzzle-lab/blob/9ff186f036ba9528e3c485b1bbddb3eb1b1904ca/src/App.tsx#L96-L98",
         "https://github.com/Bamboosato/app-slide-puzzle-lab/blob/9ff186f036ba9528e3c485b1bbddb3eb1b1904ca/src/components/puzzle-play/PuzzleBoard.tsx#L31-L40",
         "https://github.com/Bamboosato/app-slide-puzzle-lab/blob/9ff186f036ba9528e3c485b1bbddb3eb1b1904ca/src/components/puzzle-play/PuzzleHeader.tsx#L33",
-        "https://github.com/Bamboosato/app-slide-puzzle-lab/blob/9ff186f036ba9528e3c485b1bbddb3eb1b1904ca/src/components/puzzle-play/PuzzlePlayScreen.tsx#L282-L350"
+        "https://github.com/Bamboosato/app-slide-puzzle-lab/blob/9ff186f036ba9528e3c485b1bbddb3eb1b1904ca/src/components/puzzle-play/PuzzlePlayScreen.tsx#L282-L350",
+        "https://github.com/Bamboosato/app-slide-puzzle-lab/blob/266471db853305495d4f45094694b0f07a02ea72/src/logic/solver/manhattan.ts",
+        "https://github.com/Bamboosato/app-slide-puzzle-lab/blob/266471db853305495d4f45094694b0f07a02ea72/src/logic/solver/solver.test.ts"
       ],
-      "note": "proposalId: app-slide-puzzle-lab-1c675ee3b8a0-9ff186f036ba-mobile-puzzle-layout。スマートフォンのプレイ画面の盤面余白・枠と手数/時間表示・操作ボタンの間隔調整を日英紹介と2026-10-15 Updatesに反映。PR6の実装・merge日時をAsia/Tokyoに換算した変更日を採用。従来のmanifest commitと固定比較・公開配信の親側証跡・Cloud再取得403・未試験事項はmobileLayoutEvidenceに保存。利用条件と旧usage根拠は維持。",
+      "note": "proposalId: app-slide-puzzle-lab-cb19296dc479-b998d56616ce-4x4-shortest-moves。PR #10 の4×4最短手数の過大表示修正を日英詳細と2026-12-17 Updatesに反映。探索で確定できない場合の下限表示は維持。日付は実変更commitの日時をAsia/Tokyoに換算。後続PR #9 は依存更新のみのため別記事にしない。従来のスマートフォン表示改善の根拠はmobileLayoutEvidenceと固定ソースに保持。利用条件・オフライン条件・docs/app-usage-evidence.jsonは変更しない。",
       "mobileLayoutEvidence": {
         "proposalId": "app-slide-puzzle-lab-1c675ee3b8a0-9ff186f036ba-mobile-puzzle-layout",
         "checkedAt": "2026-10-16",
@@ -114,6 +116,39 @@
           }
         },
         "usageEvidencePath": "docs/app-usage-evidence.json#repositories[app-slide-puzzle-lab].mobileLayoutEvidence"
+      },
+      "verifiedAt": "2026-12-18",
+      "shortestMovesEvidence": {
+        "proposalId": "app-slide-puzzle-lab-cb19296dc479-b998d56616ce-4x4-shortest-moves",
+        "checkedAt": "2026-12-18",
+        "checkedAtTimezone": "Asia/Tokyo",
+        "baseCommit": "cb19296dc4799e76cb22bafd8b86e594501b5e3d",
+        "commit": "b998d56616ce2d5aaa0ec694b8a94c9c88735f78",
+        "compareUrl": "https://github.com/Bamboosato/app-slide-puzzle-lab/compare/cb19296dc4799e76cb22bafd8b86e594501b5e3d...b998d56616ce2d5aaa0ec694b8a94c9c88735f78",
+        "fixPullRequest": "https://github.com/Bamboosato/app-slide-puzzle-lab/pull/10",
+        "fixCommit": "266471db853305495d4f45094694b0f07a02ea72",
+        "dateEvidence": {
+          "committedAt": "2026-12-17T03:39:57Z",
+          "mergedAt": "2026-12-17T03:39:58Z",
+          "timezone": "Asia/Tokyo",
+          "meaningfulChangeDate": "2026-12-17"
+        },
+        "subsequentDependencyUpdate": {
+          "pullRequest": "https://github.com/Bamboosato/app-slide-puzzle-lab/pull/9",
+          "commit": "b998d56616ce2d5aaa0ec694b8a94c9c88735f78",
+          "note": "cross-spawn・terserの依存更新。利用者向け変更日は進めず、更新記事を分けない。"
+        },
+        "sourceVerification": "Cloudで公開repo、PR #10 の修正差分と固定ソースを再確認。重複する衝突の過大加算を修正し、15手・16手および転置配置の回帰テストを追加。formatShortestMovesは確定値とtimeout/lower_bound/errorの下限表示を区別。",
+        "parentVerification": {
+          "appUrl": "https://app-slide-puzzle-lab.vercel.app/",
+          "publishedCommit": "b998d56616ce2d5aaa0ec694b8a94c9c88735f78",
+          "scope": "親の監視で15手・16手の回帰、候補Chromium、公開配布ファイルとの一致を確認済み。今回のCloud作業ではこの実行結果を引き継ぎ、アプリの再試験は行っていない。"
+        },
+        "unverified": [
+          "実機でのアプリ動作",
+          "全初期配置の網羅試験",
+          "今回のCloud作業でのアプリ本体の通信・オフライン再試験"
+        ]
       }
     },
     {
