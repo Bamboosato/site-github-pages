@@ -5,9 +5,9 @@ title: "ClipTray"
 slug: "clip-tray"
 category: "utilities"
 description: "スクリーンショットや参考画像を一時保存し、グループ整理・文字抽出・簡単な画像編集で再利用するツール。"
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-23"
 status: "active"
-tags: ["React","TypeScript","IndexedDB","Tesseract.js","PWA"]
+tags: ["React","TypeScript","IndexedDB","PaddleOCR","ONNX Runtime Web","PWA"]
 featured: false
 appUrl: "https://clip-tray.bamboosato.com/"
 githubUrl: "https://github.com/Bamboosato/clip-tray"
@@ -31,7 +31,11 @@ usageNote: "Windows・macOSのデスクトップブラウザー向けです。�
 
 ## 特徴と利用条件
 
-画像処理と保存はブラウザー内で行います。自動OCRは初期状態で有効で、手動実行へ切り替えられます。認識結果は確認して利用してください。
+画像処理と保存はブラウザー内で行います。自動OCRは初期状態で有効で、手動実行へ切り替えられます。
+
+日本語・英語の文字認識にPaddleOCR（PP-OCRv6）を採用し、日本語のスクリーンショットを読み取りやすくするために画像を前処理します。画像の取り込み時と編集内容の保存時には、PCのブラウザーが保存用に縮小・圧縮する前の画像を使って自動認識します。手動で再認識するときは、保存用に軽量化した画像を使う場合があります。
+
+WebGPUが利用できない場合はWASMに切り替わります。初回のモデル取得には通信が必要です。認識結果は確認して利用してください。
 
 PCの受信画面でQRコードを表示し、スマートフォンから画像を1枚送り、PCブラウザーの選んだグループに保存できます。ペアリングにはインターネット接続が必要で、直接接続できない場合は同じWi-Fiで試してください。スマートフォンは送信のみで、クラウド同期ではありません。
 
@@ -41,4 +45,4 @@ PWAのインストールと更新通知に対応する構成です。オフラ�
 
 ## 技術構成
 
-React・TypeScript・Vite、IndexedDB／Dexie、Canvas、Tesseract.js、ZXing WASMを使用します。
+React・TypeScript・Vite、IndexedDB／Dexie、Canvas、PaddleOCR（PP-OCRv6）・ONNX Runtime Web、ZXing WASMを使用します。
