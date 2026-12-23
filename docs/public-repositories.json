@@ -1633,18 +1633,18 @@
       "appId": "clip-tray",
       "category": "utilities",
       "public": true,
-      "verifiedAt": "2026-12-15",
+      "verifiedAt": "2026-12-24",
       "githubUrl": "https://github.com/Bamboosato/clip-tray",
       "appUrl": "https://clip-tray.bamboosato.com/",
       "homepageHttpStatus": 200,
-      "homepageHttpStatusSource": "Parent Dot independent HTTP observation; Cloud retrieval remained blocked by its tunnel.",
-      "updatedAt": "2026-12-14",
-      "commit": "65320ad5c27d9c27aad4bd747567f63253c321bc",
-      "commitUrl": "https://github.com/Bamboosato/clip-tray/commit/65320ad5c27d9c27aad4bd747567f63253c321bc",
-      "readmeUrl": "https://github.com/Bamboosato/clip-tray/blob/95dfc7229d2e3e9924ce304c5f17dfb336366943/README.md",
+      "homepageHttpStatusSource": "Daily review on 2026-12-24. See paddleOcrEvidence.",
+      "updatedAt": "2026-12-23",
+      "commit": "dfcec9972938deaed19dd4f69e4ef0a7029a6cc9",
+      "commitUrl": "https://github.com/Bamboosato/clip-tray/commit/dfcec9972938deaed19dd4f69e4ef0a7029a6cc9",
+      "readmeUrl": "https://github.com/Bamboosato/clip-tray/blob/dfcec9972938deaed19dd4f69e4ef0a7029a6cc9/README.md",
       "proposalId": "clip-tray-initial-95dfc7229d2e-public-listing",
       "repositoryId": 1463637760,
-      "sourceHead": "65320ad5c27d9c27aad4bd747567f63253c321bc",
+      "sourceHead": "dfcec9972938deaed19dd4f69e4ef0a7029a6cc9",
       "dateEvidence": {
         "featureCommit": "08704195b122f5038b67c7c976a9f476ed7bc71b",
         "featureCommitDate": "2026-11-19T07:35:04Z",
@@ -1834,6 +1834,56 @@
         ],
         "notVerified": [
           "No independent phone/desktop transfer test, 4G/5G connectivity, iOS test, or offline transfer test in this task. No mobile image library or cloud-sync claim."
+        ]
+      },
+      "paddleOcrEvidence": {
+        "proposalId": "clip-tray-65320ad5c27d-dfcec9972938-paddle-ocr",
+        "checkedAt": "2026-12-24",
+        "checkedAtTimezone": "Asia/Tokyo",
+        "siteBaseCommit": "9413ec7979875b969d0c9282fcdfdce453699b1f",
+        "baseCommit": "65320ad5c27d9c27aad4bd747567f63253c321bc",
+        "commit": "dfcec9972938deaed19dd4f69e4ef0a7029a6cc9",
+        "commitUrl": "https://github.com/Bamboosato/clip-tray/commit/dfcec9972938deaed19dd4f69e4ef0a7029a6cc9",
+        "compareUrl": "https://github.com/Bamboosato/clip-tray/compare/65320ad5c27d9c27aad4bd747567f63253c321bc...dfcec9972938deaed19dd4f69e4ef0a7029a6cc9",
+        "pullRequest": "https://github.com/Bamboosato/clip-tray/pull/6",
+        "mergedAt": "2026-12-23T05:37:46Z",
+        "updatedAt": "2026-12-23",
+        "sourceUrls": [
+          "https://github.com/Bamboosato/clip-tray/blob/dfcec9972938deaed19dd4f69e4ef0a7029a6cc9/README.md",
+          "https://github.com/Bamboosato/clip-tray/blob/dfcec9972938deaed19dd4f69e4ef0a7029a6cc9/docs/SPEC.md",
+          "https://github.com/Bamboosato/clip-tray/blob/dfcec9972938deaed19dd4f69e4ef0a7029a6cc9/src/App.tsx",
+          "https://github.com/Bamboosato/clip-tray/blob/dfcec9972938deaed19dd4f69e4ef0a7029a6cc9/src/hooks/useOcrQueue.ts",
+          "https://github.com/Bamboosato/clip-tray/blob/dfcec9972938deaed19dd4f69e4ef0a7029a6cc9/src/utils/ocrEngine.ts",
+          "https://github.com/Bamboosato/clip-tray/blob/dfcec9972938deaed19dd4f69e4ef0a7029a6cc9/src/utils/ocrPreprocess.ts",
+          "https://github.com/Bamboosato/clip-tray/blob/dfcec9972938deaed19dd4f69e4ef0a7029a6cc9/src/utils/paddleOcr.worker.ts",
+          "https://github.com/Bamboosato/clip-tray/blob/dfcec9972938deaed19dd4f69e4ef0a7029a6cc9/vite.config.ts",
+          "https://github.com/Bamboosato/clip-tray/blob/dfcec9972938deaed19dd4f69e4ef0a7029a6cc9/package.json"
+        ],
+        "confirmed": [
+          "PaddleOCR PP-OCRv6_small replaces Tesseract.js for Japanese and English. Screenshot preprocessing and browser-side ONNX Runtime Web inference in a dedicated worker prefer WebGPU with WASM fallback. Initial model and WASM downloads require connectivity. Offline reuse depends on caches.",
+          "Automatic OCR temporarily uses the desktop input or edited Blob before storage optimization. Manual retries can use stored images and phone inputs may already be optimized. Storage and access conditions are unchanged."
+        ],
+        "production": {
+          "source": "Daily review observation. The site editor rechecked the public main SHA and OCR source only.",
+          "url": "https://clip-tray.bamboosato.com/",
+          "httpStatus": 200,
+          "deploymentId": "dpl_EjWvN9VUg9RSotcQxNtF8aZGxQH4",
+          "status": "READY",
+          "gitSha": "dfcec9972938deaed19dd4f69e4ef0a7029a6cc9",
+          "entry": "/assets/index-C6z-Lhz_.js",
+          "worker": "/assets/paddleOcr.worker-VKSCqjFk.js",
+          "workerSha256": "7ca11eedc2c2cb148948a854e7171ec592dc43fac66b58a9103d8fb7427d7dbb",
+          "markers": [
+            "PP-OCRv6_small",
+            "webgpu",
+            "wasm",
+            "model URLs"
+          ]
+        },
+        "notVerified": [
+          "OCR execution and accuracy comparisons",
+          "WebGPU and WASM fallback on real devices",
+          "Offline restart"
         ]
       }
     },

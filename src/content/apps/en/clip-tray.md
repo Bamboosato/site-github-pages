@@ -5,9 +5,9 @@ title: "ClipTray"
 slug: "clip-tray"
 category: "utilities"
 description: "Temporarily store screenshots and reference images, organize them into groups, and reuse them with text extraction and simple editing."
-updatedAt: "2026-12-14"
+updatedAt: "2026-12-23"
 status: "active"
-tags: ["React","TypeScript","IndexedDB","Tesseract.js","PWA"]
+tags: ["React","TypeScript","IndexedDB","PaddleOCR","ONNX Runtime Web","PWA"]
 featured: false
 appUrl: "https://clip-tray.bamboosato.com/"
 githubUrl: "https://github.com/Bamboosato/clip-tray"
@@ -31,7 +31,11 @@ Import screenshots and reference images by pasting, dropping files, or choosing 
 
 ## Design and usage
 
-Image processing and storage run in the browser. Automatic OCR is enabled by default and can be switched to manual operation. Review recognition results before using them.
+Image processing and storage run in the browser. Automatic OCR is enabled by default and can be switched to manual operation. 
+
+ClipTray uses PaddleOCR (PP-OCRv6) for Japanese and English and preprocesses screenshots to help recognize Japanese text. When you import an image or save an edit, automatic OCR uses the image supplied to the desktop browser before it resizes or compresses it for storage. Manual OCR may use the optimized image in storage.
+
+OCR prefers WebGPU and falls back to WASM. The first model download requires an internet connection. Review recognition results before using them.
 
 Show a QR code on the desktop receiver, then send an image from your phone and save it to the selected group in the desktop browser. Pairing requires an Internet connection. If a direct connection fails, try the same Wi-Fi network. The phone is a sender only; this is not cloud sync.
 
@@ -41,4 +45,4 @@ The app includes PWA installation and update notifications. Offline use depends 
 
 ## Technologies
 
-Built with React, TypeScript, Vite, IndexedDB/Dexie, Canvas, Tesseract.js, and ZXing WASM.
+Built with React, TypeScript, Vite, IndexedDB/Dexie, Canvas, PaddleOCR (PP-OCRv6), ONNX Runtime Web, and ZXing WASM.
