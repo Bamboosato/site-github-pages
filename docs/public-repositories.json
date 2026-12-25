@@ -1633,18 +1633,18 @@
       "appId": "clip-tray",
       "category": "utilities",
       "public": true,
-      "verifiedAt": "2026-12-24",
+      "verifiedAt": "2026-12-26",
       "githubUrl": "https://github.com/Bamboosato/clip-tray",
       "appUrl": "https://clip-tray.bamboosato.com/",
       "homepageHttpStatus": 200,
-      "homepageHttpStatusSource": "Daily review on 2026-12-24. See paddleOcrEvidence.",
-      "updatedAt": "2026-12-23",
-      "commit": "dfcec9972938deaed19dd4f69e4ef0a7029a6cc9",
-      "commitUrl": "https://github.com/Bamboosato/clip-tray/commit/dfcec9972938deaed19dd4f69e4ef0a7029a6cc9",
-      "readmeUrl": "https://github.com/Bamboosato/clip-tray/blob/dfcec9972938deaed19dd4f69e4ef0a7029a6cc9/README.md",
+      "homepageHttpStatusSource": "Daily review on 2026-12-26. See previewDragPanEvidence.",
+      "updatedAt": "2026-12-25",
+      "commit": "56fbd97c090cd421de3fce7377f0a0500e163c6f",
+      "commitUrl": "https://github.com/Bamboosato/clip-tray/commit/56fbd97c090cd421de3fce7377f0a0500e163c6f",
+      "readmeUrl": "https://github.com/Bamboosato/clip-tray/blob/56fbd97c090cd421de3fce7377f0a0500e163c6f/README.md",
       "proposalId": "clip-tray-initial-95dfc7229d2e-public-listing",
       "repositoryId": 1463637760,
-      "sourceHead": "dfcec9972938deaed19dd4f69e4ef0a7029a6cc9",
+      "sourceHead": "56fbd97c090cd421de3fce7377f0a0500e163c6f",
       "dateEvidence": {
         "featureCommit": "08704195b122f5038b67c7c976a9f476ed7bc71b",
         "featureCommitDate": "2026-11-19T07:35:04Z",
@@ -1884,6 +1884,47 @@
           "OCR execution and accuracy comparisons",
           "WebGPU and WASM fallback on real devices",
           "Offline restart"
+        ]
+      },
+      "previewDragPanEvidence": {
+        "proposalId": "clip-tray-dfcec9972938-56fbd97c090c-preview-drag-pan",
+        "checkedAt": "2026-12-26",
+        "checkedAtTimezone": "Asia/Tokyo",
+        "siteBaseCommit": "5914237a062abc1417f65d3b1b493cbf6886da59",
+        "baseCommit": "dfcec9972938deaed19dd4f69e4ef0a7029a6cc9",
+        "commit": "56fbd97c090cd421de3fce7377f0a0500e163c6f",
+        "commitUrl": "https://github.com/Bamboosato/clip-tray/commit/56fbd97c090cd421de3fce7377f0a0500e163c6f",
+        "compareUrl": "https://github.com/Bamboosato/clip-tray/compare/dfcec9972938deaed19dd4f69e4ef0a7029a6cc9...56fbd97c090cd421de3fce7377f0a0500e163c6f",
+        "pullRequest": "https://github.com/Bamboosato/clip-tray/pull/7",
+        "mergedAt": "2026-12-25T12:46+09:00",
+        "updatedAt": "2026-12-25",
+        "sourceUrls": [
+          "https://github.com/Bamboosato/clip-tray/blob/56fbd97c090cd421de3fce7377f0a0500e163c6f/src/App.tsx",
+          "https://github.com/Bamboosato/clip-tray/blob/56fbd97c090cd421de3fce7377f0a0500e163c6f/src/components/ImageGrid.tsx",
+          "https://github.com/Bamboosato/clip-tray/blob/56fbd97c090cd421de3fce7377f0a0500e163c6f/src/components/LightboxModal.tsx"
+        ],
+        "confirmed": [
+          "The daily review compared these three files. The README does not describe this change.",
+          "Dragging pans the standard image preview above 100% zoom. Disabling native image dragging and suspending grid file-drop listeners while the modal is open prevent unintended duplicate imports."
+        ],
+        "production": {
+          "source": "Daily review confirmed the Vercel production SHA and successful HTML and JavaScript responses.",
+          "url": "https://clip-tray.bamboosato.com/",
+          "deploymentId": "dpl_FR8vEHUvRNHowvQW8EUrEtQXhZH4",
+          "status": "READY",
+          "gitSha": "56fbd97c090cd421de3fce7377f0a0500e163c6f",
+          "entry": "/assets/index-CApSL4D7.js",
+          "entryBytes": 410900,
+          "entrySha256": "6a418d8add46438eeeb8f20e764732677be1a63d267da74b43ad0d32058162e0",
+          "markers": [
+            "translate3d",
+            "cursor-grabbing",
+            "setPointerCapture"
+          ]
+        },
+        "notVerified": [
+          "In-app dragging and duplicate import prevention",
+          "Real-device behavior"
         ]
       }
     },
