@@ -5,7 +5,7 @@ title: "ClipTray"
 slug: "clip-tray"
 category: "utilities"
 description: "Temporarily store screenshots and reference images, organize them into groups, and reuse them with text extraction and simple editing."
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-25"
 status: "active"
 tags: ["React","TypeScript","IndexedDB","PaddleOCR","ONNX Runtime Web","PWA"]
 featured: false
@@ -24,7 +24,7 @@ Import screenshots and reference images by pasting, dropping files, or choosing 
 
 - Create and reorder groups, move images, pin items, and search notes
 - Japanese and English OCR plus barcode and QR-code reading, with review, editing, and copying of extracted text
-- Zoomable previews, copying as PNG, and image downloads
+- Drag a zoomed-in image to pan in the standard preview. You can also copy the image as a PNG or download it.
 - Print the single saved image shown in the standard preview, including its note if present, using the toolbar or Ctrl/⌘+P, or save it as a PDF from the browser’s print dialog.
 - Crop images and add rectangular or elliptical frames, arrows, mosaic blocks, or text; hold Shift while dragging with the ellipse tool to draw a perfect circle. Copy edits, save a new image, or overwrite the stored image
 - Choose 24-hour, three-day, seven-day, 30-day, or unlimited retention and clear unpinned images in bulk
