@@ -2114,13 +2114,13 @@
       "appId": "secure-sync-memo",
       "category": "utilities",
       "public": true,
-      "verifiedAt": "2026-12-10",
+      "verifiedAt": "2026-12-28",
       "githubUrl": "https://github.com/Bamboosato/secure-sync-memo",
       "appUrl": "https://memo.bamboosato.com/",
       "createdAt": "2026-11-27",
-      "updatedAt": "2026-12-10",
-      "commit": "f64ab11baf5aaf9cfaace0d0a8ac89417e3dc5d6",
-      "commitUrl": "https://github.com/Bamboosato/secure-sync-memo/commit/f64ab11baf5aaf9cfaace0d0a8ac89417e3dc5d6",
+      "updatedAt": "2026-12-28",
+      "commit": "881a66ae4d772e2bd0bc852d3ba6d098fd02d4d8",
+      "commitUrl": "https://github.com/Bamboosato/secure-sync-memo/commit/881a66ae4d772e2bd0bc852d3ba6d098fd02d4d8",
       "readmeUrl": "https://github.com/Bamboosato/secure-sync-memo/blob/05f61a436b9efb8895c240d9547d82097fa82a0d/README.md",
       "proposalId": "secure-sync-memo-initial-05f61a436b9e-public-listing",
       "siteBaseCommit": "5e92d15ad2bea43f629c29d8236e19956cb56e83",
@@ -2305,6 +2305,69 @@
           "updatedAt": "2026-12-02",
           "commit": "cf5e28ce611e283a4b7aba10d757c4b0356197fc",
           "commitUrl": "https://github.com/Bamboosato/secure-sync-memo/commit/cf5e28ce611e283a4b7aba10d757c4b0356197fc"
+        }
+      },
+      "compactWorkspaceHelpEvidence": {
+        "proposalId": "secure-sync-memo-c357465971ed-881a66ae4d77-compact-workspace-help",
+        "checkedAt": "2026-12-28",
+        "checkedAtTimezone": "Etc/UTC",
+        "siteBaseCommit": "a57c0ed17ac81e74ae067446594679289b574e24",
+        "baseCommit": "c357465971ed476bdb428e442465d5874b16e16c",
+        "commit": "881a66ae4d772e2bd0bc852d3ba6d098fd02d4d8",
+        "sourceReference": "https://github.com/Bamboosato/secure-sync-memo/pull/27",
+        "compareUrl": "https://github.com/Bamboosato/secure-sync-memo/compare/c357465971ed476bdb428e442465d5874b16e16c...881a66ae4d772e2bd0bc852d3ba6d098fd02d4d8",
+        "sourceUrls": [
+          "https://github.com/Bamboosato/secure-sync-memo/blob/881a66ae4d772e2bd0bc852d3ba6d098fd02d4d8/src/App.tsx",
+          "https://github.com/Bamboosato/secure-sync-memo/blob/881a66ae4d772e2bd0bc852d3ba6d098fd02d4d8/src/components/HelpDialog.tsx",
+          "https://github.com/Bamboosato/secure-sync-memo/blob/881a66ae4d772e2bd0bc852d3ba6d098fd02d4d8/src/components/NoteEditor.tsx",
+          "https://github.com/Bamboosato/secure-sync-memo/blob/881a66ae4d772e2bd0bc852d3ba6d098fd02d4d8/src/components/NoteList.tsx",
+          "https://github.com/Bamboosato/secure-sync-memo/blob/881a66ae4d772e2bd0bc852d3ba6d098fd02d4d8/src/lib/shortcuts.ts",
+          "https://github.com/Bamboosato/secure-sync-memo/blob/881a66ae4d772e2bd0bc852d3ba6d098fd02d4d8/src/styles/global.css"
+        ],
+        "scope": "PR #27 workspace controls and help only. Existing sign-in and encryption descriptions remain unchanged. Invite-only LINE functionality remains excluded.",
+        "confirmed": [
+          "Desktop save and edit controls moved to the top bar. New note creation sits beside search.",
+          "The header question mark opens instructions and keyboard shortcuts. Left and right arrow keys navigate view tabs.",
+          "Mobile notifications and update banners shift above the bottom editor action bar when present."
+        ],
+        "dateEvidence": {
+          "applicationUpdateDate": "2026-12-28",
+          "mergedAt": "2026-12-28T07:40:08Z",
+          "timezone": "Asia/Tokyo",
+          "source": "https://github.com/Bamboosato/secure-sync-memo/commit/881a66ae4d772e2bd0bc852d3ba6d098fd02d4d8",
+          "reason": "PR #27 merged on December 28 at 16:40 JST."
+        },
+        "ciEvidence": {
+          "url": "https://github.com/Bamboosato/secure-sync-memo/actions/runs/52249769712",
+          "headSha": "881a66ae4d772e2bd0bc852d3ba6d098fd02d4d8",
+          "event": "push",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        "productionDeliveryEvidence": {
+          "assetUrls": [
+            "https://memo.bamboosato.com/assets/index-D4npJhEZ.js",
+            "https://sync-memo-366f4.web.app/assets/index-D4npJhEZ.js"
+          ],
+          "assetSha256": "7383836dbac56c19a73cddf2baee347042016ed866219e816fd1d86bab0df358",
+          "markers": [
+            "Help",
+            "open-help",
+            "actionbar"
+          ],
+          "method": "Supplied public entry-script observations for both hosts. PR #27 separately reports local Firebase emulator and headless Chrome tests.",
+          "exactFullBuildMatchVerified": false,
+          "authenticatedOperationTested": false,
+          "physicalDeviceTested": false
+        },
+        "notVerified": [
+          "No independent Firebase Hosting commit attribution, signed-in production testing or physical device testing."
+        ],
+        "previousInventory": {
+          "verifiedAt": "2026-12-10",
+          "updatedAt": "2026-12-10",
+          "commit": "f64ab11baf5aaf9cfaace0d0a8ac89417e3dc5d6",
+          "commitUrl": "https://github.com/Bamboosato/secure-sync-memo/commit/f64ab11baf5aaf9cfaace0d0a8ac89417e3dc5d6"
         }
       }
     },

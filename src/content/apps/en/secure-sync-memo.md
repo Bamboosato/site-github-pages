@@ -6,7 +6,7 @@ slug: secure-sync-memo
 category: utilities
 description: "A personal Markdown notebook with Google sign-in and a passphrase, encrypting note bodies in the browser before saving them to Firebase."
 createdAt: "2026-11-27"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-28"
 status: active
 tags: ["React","TypeScript","Firebase","PWA"]
 featured: false
@@ -29,6 +29,8 @@ Organize personal Markdown notes across your own devices. Sign in with a Google 
 - Toggle checklists in preview and copy the note body using the top copy button
 - Review and restore deleted notes from the trash
 - Receive text from the system share menu in the installed PWA on supported operating systems and browsers
+
+On desktop, use the top bar to save or edit a note and the button beside the search box to create one. Select the question mark in the header to see instructions and keyboard shortcuts. Use the left and right arrow keys to move between view tabs.
 
 On a phone, the editor’s List button asks what to do with unsaved changes. In normal editing, you can keep editing, discard changes and return, or save and return.
 
